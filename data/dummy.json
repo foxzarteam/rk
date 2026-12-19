@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "1",
+    "name": "OPC Cement 50kg Bag",
+    "categories": [
+      "Cement"
+    ],
+    "description": "High-strength OPC cement for foundations, slabs, and general construction work.",
+    "price": 380,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "50 kg",
+        "image": {
+          "src": "cement-1.jpg",
+          "alt": "OPC Cement 50kg Bag 50 kg"
+        }
+      },
+      {
+        "name": "Bulk order",
+        "image": {
+          "src": "cement-2.jpg",
+          "alt": "OPC Cement 50kg Bag Bulk order"
+        }
+      }
+    ],
+    "images": [
+      "cement-1.jpg",
+      "cement-2.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "High-strength OPC cement for foundations, slabs, and general construction work.",
+          "OPC Cement 50kg Bag is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Grade",
+                "value": "OPC 53"
+              },
+              {
+                "label": "Pack size",
+                "value": "50 kg"
+              },
+              {
+                "label": "Use",
+                "value": "RCC, plaster, masonry"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Cement"
+              },
+              {
+                "label": "Pack",
+                "value": "50 kg bag"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "2",
+    "name": "PPC Portland Cement 50kg",
+    "categories": [
+      "Cement"
+    ],
+    "description": "Portland pozzolana cement for plaster, brickwork, and durable finishing.",
+    "price": 365,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "50 kg",
+        "image": {
+          "src": "cement-2.jpg",
+          "alt": "PPC Portland Cement 50kg 50 kg"
+        }
+      },
+      {
+        "name": "Bulk order",
+        "image": {
+          "src": "cement-1.jpg",
+          "alt": "PPC Portland Cement 50kg Bulk order"
+        }
+      }
+    ],
+    "images": [
+      "cement-2.jpg",
+      "cement-1.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Portland pozzolana cement for plaster, brickwork, and durable finishing.",
+          "PPC Portland Cement 50kg is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Grade",
+                "value": "PPC"
+              },
+              {
+                "label": "Pack size",
+                "value": "50 kg"
+              },
+              {
+                "label": "Use",
+                "value": "Plaster and masonry"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Cement"
+              },
+              {
+                "label": "Pack",
+                "value": "50 kg bag"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "3",
+    "name": "TMT Steel Bar 12mm",
+    "categories": [
+      "Steel & Metal"
+    ],
+    "description": "Fe 500 TMT bars for columns, beams, and reinforced concrete structures.",
+    "price": 68,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "12 mm",
+        "image": {
+          "src": "steel-1.jpg",
+          "alt": "TMT Steel Bar 12mm 12 mm"
+        }
+      },
+      {
+        "name": "16 mm",
+        "image": {
+          "src": "steel-2.jpg",
+          "alt": "TMT Steel Bar 12mm 16 mm"
+        }
+      }
+    ],
+    "images": [
+      "steel-1.jpg",
+      "steel-2.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Fe 500 TMT bars for columns, beams, and reinforced concrete structures.",
+          "TMT Steel Bar 12mm is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Diameter",
+                "value": "12 mm"
+              },
+              {
+                "label": "Grade",
+                "value": "Fe 500"
+              },
+              {
+                "label": "Use",
+                "value": "RCC construction"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Steel & Metal"
+              },
+              {
+                "label": "Pack",
+                "value": "Per kg"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "4",
+    "name": "GI Binding Wire 20kg",
+    "categories": [
+      "Steel & Metal"
+    ],
+    "description": "Galvanised binding wire for tying TMT bars and site reinforcement work.",
+    "price": 1450,
+    "rating": 4,
+    "variants": [
+      {
+        "name": "20 kg",
+        "image": {
+          "src": "steel-2.jpg",
+          "alt": "GI Binding Wire 20kg 20 kg"
+        }
+      },
+      {
+        "name": "10 kg",
+        "image": {
+          "src": "steel-1.jpg",
+          "alt": "GI Binding Wire 20kg 10 kg"
+        }
+      }
+    ],
+    "images": [
+      "steel-2.jpg",
+      "steel-1.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Galvanised binding wire for tying TMT bars and site reinforcement work.",
+          "GI Binding Wire 20kg is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Weight",
+                "value": "20 kg"
+              },
+              {
+                "label": "Type",
+                "value": "GI binding wire"
+              },
+              {
+                "label": "Use",
+                "value": "Rebar tying"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Steel & Metal"
+              },
+              {
+                "label": "Pack",
+                "value": "20 kg coil"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "5",
+    "name": "Interior Emulsion Paint 20L",
+    "categories": [
+      "Paints & Finishes"
+    ],
+    "description": "Smooth interior emulsion for walls and ceilings with a clean, lasting finish.",
+    "price": 4200,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "White",
+        "image": {
+          "src": "paints-1.jpg",
+          "alt": "Interior Emulsion Paint 20L White"
+        }
+      },
+      {
+        "name": "Tinted",
+        "image": {
+          "src": "paints-2.jpg",
+          "alt": "Interior Emulsion Paint 20L Tinted"
+        }
+      }
+    ],
+    "images": [
+      "paints-1.jpg",
+      "paints-2.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Smooth interior emulsion for walls and ceilings with a clean, lasting finish.",
+          "Interior Emulsion Paint 20L is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Volume",
+                "value": "20 L"
+              },
+              {
+                "label": "Finish",
+                "value": "Matt emulsion"
+              },
+              {
+                "label": "Use",
+                "value": "Interior walls"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Paints & Finishes"
+              },
+              {
+                "label": "Pack",
+                "value": "20 litre bucket"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "6",
+    "name": "Exterior Weatherproof Paint 10L",
+    "categories": [
+      "Paints & Finishes"
+    ],
+    "description": "Weatherproof exterior paint that protects walls from sun, rain, and dust.",
+    "price": 2850,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "White",
+        "image": {
+          "src": "paints-2.jpg",
+          "alt": "Exterior Weatherproof Paint 10L White"
+        }
+      },
+      {
+        "name": "Tinted",
+        "image": {
+          "src": "paints-1.jpg",
+          "alt": "Exterior Weatherproof Paint 10L Tinted"
+        }
+      }
+    ],
+    "images": [
+      "paints-2.jpg",
+      "paints-1.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Weatherproof exterior paint that protects walls from sun, rain, and dust.",
+          "Exterior Weatherproof Paint 10L is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Volume",
+                "value": "10 L"
+              },
+              {
+                "label": "Finish",
+                "value": "Exterior"
+              },
+              {
+                "label": "Use",
+                "value": "Outer walls"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Paints & Finishes"
+              },
+              {
+                "label": "Pack",
+                "value": "10 litre bucket"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "7",
+    "name": "LED Bulb 9W Pack of 4",
+    "categories": [
+      "Electrical & Lighting"
+    ],
+    "description": "Energy-saving 9W LED bulbs for homes, shops, and site lighting.",
+    "price": 399,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "Cool white",
+        "image": {
+          "src": "electrical-1.jpg",
+          "alt": "LED Bulb 9W Pack of 4 Cool white"
+        }
+      },
+      {
+        "name": "Warm white",
+        "image": {
+          "src": "electrical-2.jpg",
+          "alt": "LED Bulb 9W Pack of 4 Warm white"
+        }
+      }
+    ],
+    "images": [
+      "electrical-1.jpg",
+      "electrical-2.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Energy-saving 9W LED bulbs for homes, shops, and site lighting.",
+          "LED Bulb 9W Pack of 4 is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Wattage",
+                "value": "9 W"
+              },
+              {
+                "label": "Pack",
+                "value": "4 bulbs"
+              },
+              {
+                "label": "Base",
+                "value": "B22"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Electrical & Lighting"
+              },
+              {
+                "label": "Pack",
+                "value": "Pack of 4"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "8",
+    "name": "Modular Switch Board 8 Module",
+    "categories": [
+      "Electrical & Lighting"
+    ],
+    "description": "Ready modular switch board for lighting, fans, and household electrical points.",
+    "price": 850,
+    "rating": 4,
+    "variants": [
+      {
+        "name": "White",
+        "image": {
+          "src": "electrical-2.jpg",
+          "alt": "Modular Switch Board 8 Module White"
+        }
+      },
+      {
+        "name": "Ivory",
+        "image": {
+          "src": "electrical-1.jpg",
+          "alt": "Modular Switch Board 8 Module Ivory"
+        }
+      }
+    ],
+    "images": [
+      "electrical-2.jpg",
+      "electrical-1.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Ready modular switch board for lighting, fans, and household electrical points.",
+          "Modular Switch Board 8 Module is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Modules",
+                "value": "8"
+              },
+              {
+                "label": "Type",
+                "value": "Modular plate"
+              },
+              {
+                "label": "Use",
+                "value": "Home wiring"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Electrical & Lighting"
+              },
+              {
+                "label": "Pack",
+                "value": "8 module plate"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "9",
+    "name": "Ceramic Floor Tiles 2x2 ft",
+    "categories": [
+      "Tiles"
+    ],
+    "description": "Durable ceramic floor tiles for living rooms, shops, and corridors.",
+    "price": 980,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "Glossy",
+        "image": {
+          "src": "tiles-1.jpg",
+          "alt": "Ceramic Floor Tiles 2x2 ft Glossy"
+        }
+      },
+      {
+        "name": "Matt",
+        "image": {
+          "src": "tiles-2.jpg",
+          "alt": "Ceramic Floor Tiles 2x2 ft Matt"
+        }
+      }
+    ],
+    "images": [
+      "tiles-1.jpg",
+      "tiles-2.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Durable ceramic floor tiles for living rooms, shops, and corridors.",
+          "Ceramic Floor Tiles 2x2 ft is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Size",
+                "value": "2 x 2 ft"
+              },
+              {
+                "label": "Type",
+                "value": "Ceramic floor tile"
+              },
+              {
+                "label": "Use",
+                "value": "Indoor flooring"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Tiles"
+              },
+              {
+                "label": "Pack",
+                "value": "Per box"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "10",
+    "name": "Wall Tiles 1x1.5 ft",
+    "categories": [
+      "Tiles"
+    ],
+    "description": "Easy-clean wall tiles for kitchens, bathrooms, and utility areas.",
+    "price": 760,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "Glossy",
+        "image": {
+          "src": "tiles-2.jpg",
+          "alt": "Wall Tiles 1x1.5 ft Glossy"
+        }
+      },
+      {
+        "name": "Matt",
+        "image": {
+          "src": "tiles-1.jpg",
+          "alt": "Wall Tiles 1x1.5 ft Matt"
+        }
+      }
+    ],
+    "images": [
+      "tiles-2.jpg",
+      "tiles-1.jpg"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Easy-clean wall tiles for kitchens, bathrooms, and utility areas.",
+          "Wall Tiles 1x1.5 ft is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
+          "Ask in store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Size",
+                "value": "1 x 1.5 ft"
+              },
+              {
+                "label": "Type",
+                "value": "Ceramic wall tile"
+              },
+              {
+                "label": "Use",
+                "value": "Kitchen and bathroom"
+              }
+            ]
+          },
+          {
+            "label": "Supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Tiles"
+              },
+              {
+                "label": "Pack",
+                "value": "Per box"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality material and fair rate. Useful for our site work."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "avatar.png",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  }
+]

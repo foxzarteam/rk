@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "category": "cement",
+    "image": {
+      "src": "/images/cement-1.jpg",
+      "alt": "OPC Cement 50kg Bag"
+    },
+    "rating": 5,
+    "name": "OPC Cement 50kg Bag",
+    "price": 380,
+    "description": "High-strength OPC cement for foundations, slabs, and general construction work."
+  },
+  {
+    "id": 2,
+    "category": "cement",
+    "image": {
+      "src": "/images/cement-2.jpg",
+      "alt": "PPC Portland Cement 50kg"
+    },
+    "rating": 5,
+    "name": "PPC Portland Cement 50kg",
+    "price": 365,
+    "description": "Portland pozzolana cement for plaster, brickwork, and durable finishing."
+  },
+  {
+    "id": 3,
+    "category": "steel",
+    "image": {
+      "src": "/images/steel-1.jpg",
+      "alt": "TMT Steel Bar 12mm"
+    },
+    "rating": 5,
+    "name": "TMT Steel Bar 12mm",
+    "price": 68,
+    "description": "Fe 500 TMT bars for columns, beams, and reinforced concrete structures."
+  },
+  {
+    "id": 4,
+    "category": "steel",
+    "image": {
+      "src": "/images/steel-2.jpg",
+      "alt": "GI Binding Wire 20kg"
+    },
+    "rating": 4,
+    "name": "GI Binding Wire 20kg",
+    "price": 1450,
+    "description": "Galvanised binding wire for tying TMT bars and site reinforcement work."
+  },
+  {
+    "id": 5,
+    "category": "paints",
+    "image": {
+      "src": "/images/paints-1.jpg",
+      "alt": "Interior Emulsion Paint 20L"
+    },
+    "rating": 5,
+    "name": "Interior Emulsion Paint 20L",
+    "price": 4200,
+    "description": "Smooth interior emulsion for walls and ceilings with a clean, lasting finish."
+  },
+  {
+    "id": 6,
+    "category": "paints",
+    "image": {
+      "src": "/images/paints-2.jpg",
+      "alt": "Exterior Weatherproof Paint 10L"
+    },
+    "rating": 5,
+    "name": "Exterior Weatherproof Paint 10L",
+    "price": 2850,
+    "description": "Weatherproof exterior paint that protects walls from sun, rain, and dust."
+  },
+  {
+    "id": 7,
+    "category": "electrical",
+    "image": {
+      "src": "/images/electrical-1.jpg",
+      "alt": "LED Bulb 9W Pack of 4"
+    },
+    "rating": 5,
+    "name": "LED Bulb 9W Pack of 4",
+    "price": 399,
+    "description": "Energy-saving 9W LED bulbs for homes, shops, and site lighting."
+  },
+  {
+    "id": 8,
+    "category": "electrical",
+    "image": {
+      "src": "/images/electrical-2.jpg",
+      "alt": "Modular Switch Board 8 Module"
+    },
+    "rating": 4,
+    "name": "Modular Switch Board 8 Module",
+    "price": 850,
+    "description": "Ready modular switch board for lighting, fans, and household electrical points."
+  },
+  {
+    "id": 9,
+    "category": "tiles",
+    "image": {
+      "src": "/images/tiles-1.jpg",
+      "alt": "Ceramic Floor Tiles 2x2 ft"
+    },
+    "rating": 5,
+    "name": "Ceramic Floor Tiles 2x2 ft",
+    "price": 980,
+    "description": "Durable ceramic floor tiles for living rooms, shops, and corridors."
+  },
+  {
+    "id": 10,
+    "category": "tiles",
+    "image": {
+      "src": "/images/tiles-2.jpg",
+      "alt": "Wall Tiles 1x1.5 ft"
+    },
+    "rating": 5,
+    "name": "Wall Tiles 1x1.5 ft",
+    "price": 760,
+    "description": "Easy-clean wall tiles for kitchens, bathrooms, and utility areas."
+  }
+]
