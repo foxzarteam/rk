@@ -7,6 +7,7 @@ import { useState } from "react";
 // lib
 import { cn, formatCurrency } from "@/lib/utils";
 import { useCartProductsStore } from "@/stores/zustand";
+import { useMounted } from "@/hooks/useMounted";
 
 const cartSelectMenus: CartSelectItemProps["data"][] = [
   {
@@ -27,7 +28,9 @@ const cartSelectMenus: CartSelectItemProps["data"][] = [
 ];
 
 const CartSummary = () => {
-  const total = useCartProductsStore((state) => state.total);
+  const mounted = useMounted();
+  const storedTotal = useCartProductsStore((state) => state.total);
+  const total = mounted ? storedTotal : 0;
   const [cartSelect, setCartSelect] = useState<string>(cartSelectMenus[0].name);
 
   const handleCartSelect = (value: string) => {
@@ -59,7 +62,7 @@ const CartSummary = () => {
               Subtotal
             </p>
             <p className="font-inter text-sm font-medium text-[#141718]">
-              ₹7,900
+              {formatCurrency(total)}
             </p>
           </div>
           <div className="flex items-center justify-between py-3">

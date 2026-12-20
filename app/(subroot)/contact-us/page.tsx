@@ -5,7 +5,7 @@ import Heading from "@/ui/head";
 import Text from "@/ui/text";
 import Logo from "@/ui/assets/logo";
 import ContactForm from "@/app/(subroot)/contact-us/contactForm";
-import { COMPANY_PHONE } from "@/lib/company";
+import { COMPANY_ADDRESS, COMPANY_MAP_URL, COMPANY_PHONE } from "@/lib/company";
 
 export default function Page() {
   return (
@@ -24,6 +24,17 @@ export default function Page() {
                 {COMPANY_PHONE}
               </Link>
               .
+            </Text>
+            <Text>
+              Shop address:{" "}
+              <Link
+                href={COMPANY_MAP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border-b-2 border-[#0B3D91] font-semibold text-[#141718]"
+              >
+                {COMPANY_ADDRESS}
+              </Link>
             </Text>
           </div>
 

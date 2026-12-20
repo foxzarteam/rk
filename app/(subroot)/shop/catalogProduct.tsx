@@ -4,7 +4,6 @@
 import Link from "next/link";
 
 // ui
-import { WishlistIcon } from "@/ui/assets/svg";
 import * as ProductCard from "@/ui/card/productCard";
 
 // stores
@@ -68,27 +67,28 @@ const CatalogProduct = ({ category }: { category?: string }) => {
                 <ProductCard.Name />
                 <ProductCard.Price />
               </Link>
+              {!showDetail && (
+                <ProductCard.AddToCart
+                  width="full"
+                  fontSize="sm"
+                  className="mt-2 px-3 py-2"
+                >
+                  Add to cart
+                </ProductCard.AddToCart>
+              )}
               {showDetail && (
                 <div className="space-y-4 pt-1 lg:space-y-6">
                   <ProductCard.Description className="line-clamp-3 md:text-sm" />
 
                   <div className="flex flex-col gap-2">
-                    <ProductCard.Button
+                    <ProductCard.AddToCart
                       width="full"
                       fontSize="sm"
                       className="lg:text-base"
                     >
                       Add to cart
-                    </ProductCard.Button>
-                    <ProductCard.Button
-                      variant="ghost"
-                      width="full"
-                      fontSize="sm"
-                      className="flex items-center justify-center gap-1 lg:text-base"
-                    >
-                      <WishlistIcon fill="#141718" className="h-5 w-5" />
-                      Wishlist
-                    </ProductCard.Button>
+                    </ProductCard.AddToCart>
+                    <ProductCard.WishlistAction />
                   </div>
                 </div>
               )}

@@ -10,7 +10,12 @@ import Logo from "@/ui/assets/logo";
 import { FacebookIcon, InstagramIcon, YoutubeIcon } from "@/ui/assets/svg";
 
 // lib
-import { COMPANY_NAME, COMPANY_PHONE } from "@/lib/company";
+import {
+  COMPANY_ADDRESS,
+  COMPANY_MAP_URL,
+  COMPANY_NAME,
+  COMPANY_PHONE,
+} from "@/lib/company";
 
 const Footer = () => {
   return (
@@ -25,12 +30,22 @@ const Footer = () => {
                 className="rounded-md bg-white px-2 py-1 lg:mr-8"
               />
               <span className="h-[1px] w-8 rounded-full bg-[#6C7275] lg:hidden"></span>
-              <Link
-                href={`tel:${COMPANY_PHONE}`}
-                className="font-inter text-sm font-semibold text-[#9EC1FF] lg:pl-8"
-              >
-                {COMPANY_PHONE}
-              </Link>
+              <div className="flex flex-col items-center gap-2 text-center lg:items-start lg:pl-8 lg:text-left">
+                <Link
+                  href={`tel:${COMPANY_PHONE}`}
+                  className="font-inter text-sm font-semibold text-[#9EC1FF]"
+                >
+                  {COMPANY_PHONE}
+                </Link>
+                <Link
+                  href={COMPANY_MAP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="max-w-[320px] font-inter text-sm font-normal text-[#FEFEFE] hover:text-[#9EC1FF]"
+                >
+                  {COMPANY_ADDRESS}
+                </Link>
+              </div>
             </div>
 
             <ul className="flex flex-col gap-8 lg:flex-row lg:gap-10">

@@ -1,7 +1,7 @@
 "use client";
 
-// package
 import { create } from "zustand";
+import { persist } from "zustand/middleware";
 
 type ProductDetailProps = {
   showDetail: boolean;
@@ -25,82 +25,132 @@ export type CartProductItem = {
   price: number;
 };
 
+export type WishlistProductItem = {
+  id: number;
+  image: {
+    src: string;
+    alt: string;
+  };
+  name: string;
+  price: number;
+};
+
+function cartTotal(products: CartProductItem[]) {
+  return products.reduce(
+    (sum, product) => sum + product.quantity * product.price,
+    0,
+  );
+}
+
 type CartProductsStoreProps = {
   total: number;
   products: CartProductItem[];
-  addProduct: (product: CartProductItem) => void;
+  hydrated: boolean;
+  addProduct: (product: Omit<CartProductItem, "quantity">, quantity?: number) => void;
   removeProduct: (productId: CartProductItem["id"]) => void;
   addProductQuantity: (productId: CartProductItem["id"]) => void;
+  setProductQuantity: (productId: CartProductItem["id"], quantity: number) => void;
   updateTotal: () => void;
+  setHydrated: (hydrated: boolean) => void;
 };
 
 export const useCartProductsStore = create<CartProductsStoreProps>()(
-  (set, get) => ({
-    total: 7900,
-    products: [
-      {
-        id: 1,
-        image: {
-          src: "/images/cement-1.jpg",
-          alt: "OPC Cement 50kg Bag",
-        },
-        name: "OPC Cement 50kg Bag",
-        quantity: 2,
-        price: 380,
-        color: "50 kg",
+  persist(
+    (set, get) => ({
+      total: 0,
+      products: [],
+      hydrated: false,
+      addProduct: (product, quantity = 1) => {
+        set((state) => {
+          const existing = state.products.find((item) => item.id === product.id);
+          const products = existing
+            ? state.products.map((item) =>
+                item.id === product.id
+                  ? { ...item, quantity: item.quantity + quantity }
+                  : item,
+              )
+            : [...state.products, { ...product, quantity }];
+          return { products, total: cartTotal(products) };
+        });
       },
-      {
-        id: 2,
-        image: {
-          src: "/images/paints-1.jpg",
-          alt: "Interior Emulsion Paint 20L",
-        },
-        name: "Interior Emulsion Paint 20L",
-        quantity: 1,
-        price: 4200,
-        color: "White",
-      },
-      {
-        id: 3,
-        image: {
-          src: "/images/tiles-1.jpg",
-          alt: "Ceramic Floor Tiles 2x2 ft",
-        },
-        name: "Ceramic Floor Tiles 2x2 ft",
-        quantity: 3,
-        price: 980,
-        color: "Glossy",
-      },
-    ],
-    addProduct: (product) => {
-      set((state) => ({ ...state, products: [...state.products, product] }));
-      get().updateTotal();
-    },
-    removeProduct: (productId) =>
-      set((state) => ({
-        ...state,
-        products: state.products.filter((product) => product.id !== productId),
-      })),
-    addProductQuantity: (productId) => {
-      set((state) => ({
-        ...state,
-        products: state.products.map((product) => {
-          if (product.id === productId) {
-            return { ...product, quantity: (product.quantity += 1) };
-          }
-
-          return product;
+      removeProduct: (productId) =>
+        set((state) => {
+          const products = state.products.filter(
+            (product) => product.id !== productId,
+          );
+          return { products, total: cartTotal(products) };
         }),
-      }));
-      get().updateTotal();
+      addProductQuantity: (productId) => {
+        get().setProductQuantity(
+          productId,
+          (get().products.find((product) => product.id === productId)?.quantity ?? 0) + 1,
+        );
+      },
+      setProductQuantity: (productId, quantity) =>
+        set((state) => {
+          const products = state.products.map((product) =>
+            product.id === productId
+              ? { ...product, quantity: Math.max(1, quantity) }
+              : product,
+          );
+          return { products, total: cartTotal(products) };
+        }),
+      updateTotal: () =>
+        set((state) => ({
+          total: cartTotal(state.products),
+        })),
+      setHydrated: (hydrated) => set({ hydrated }),
+    }),
+    {
+      name: "rk-cart",
+      skipHydration: true,
+      partialize: (state) => ({ products: state.products, total: state.total }),
+      onRehydrateStorage: () => (state) => {
+        state?.setHydrated(true);
+      },
     },
-    updateTotal: () =>
-      set((state) => ({
-        ...state,
-        total: state.products.reduce(
-          (acc, product) => acc + product.quantity * product.price,
-          0,
-        ),
-      })),
-  }),
+  ),
+);
+
+type WishlistStoreProps = {
+  products: WishlistProductItem[];
+  hydrated: boolean;
+  toggleProduct: (product: WishlistProductItem) => void;
+  addProduct: (product: WishlistProductItem) => void;
+  removeProduct: (productId: number) => void;
+  setHydrated: (hydrated: boolean) => void;
+};
+
+export const useWishlistStore = create<WishlistStoreProps>()(
+  persist(
+    (set) => ({
+      products: [],
+      hydrated: false,
+      toggleProduct: (product) =>
+        set((state) => ({
+          products: state.products.some((item) => item.id === product.id)
+            ? state.products.filter((item) => item.id !== product.id)
+            : [...state.products, product],
+        })),
+      addProduct: (product) =>
+        set((state) => ({
+          products: state.products.some((item) => item.id === product.id)
+            ? state.products
+            : [...state.products, product],
+        })),
+      removeProduct: (productId) =>
+        set((state) => ({
+          products: state.products.filter((item) => item.id !== productId),
+        })),
+      setHydrated: (hydrated) => set({ hydrated }),
+    }),
+    {
+      name: "rk-wishlist",
+      skipHydration: true,
+      partialize: (state) => ({ products: state.products }),
+      onRehydrateStorage: () => (state) => {
+        state?.setHydrated(true);
+      },
+    },
+  ),
 );

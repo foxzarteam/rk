@@ -112,6 +112,13 @@ export default function CatalogSlider() {
                   <ProductCard.Price />
                 </ProductCard.Content>
               </Link>
+              <ProductCard.AddToCart
+                width="full"
+                fontSize="sm"
+                className="px-3 py-2"
+              >
+                Add to cart
+              </ProductCard.AddToCart>
             </ProductCard.Root>
           </div>
         ))}

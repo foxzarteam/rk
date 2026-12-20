@@ -1,4 +1,5 @@
 // package
+import { useState } from "react";
 import Link from "next/link";
 
 // ui
@@ -7,6 +8,7 @@ import Button from "@/ui/button";
 import {
   CartIcon,
   CloseIcon,
+  DropdownIcon,
   FacebookIcon,
   InstagramIcon,
   NotificationCount,
@@ -16,45 +18,34 @@ import {
 } from "@/ui/assets/svg";
 
 // lib
+import { categories } from "@/lib/categories";
 import { COMPANY_PHONE } from "@/lib/company";
 import { cn } from "@/lib/utils";
+import { useCartProductsStore, useWishlistStore } from "@/stores/zustand";
+import { useMounted } from "@/hooks/useMounted";
 
-const links = [
+const linksBeforeShop = [
   {
     id: "home",
     path: "/",
     name: "Home",
   },
+];
+
+const shopCategories = [
   {
-    id: "shop",
+    id: "all-categories",
     path: "/shop",
-    name: "Shop",
+    name: "All Categories",
   },
-  {
-    id: "cement",
-    path: "/shop?category=cement",
-    name: "Cement",
-  },
-  {
-    id: "steel",
-    path: "/shop?category=steel",
-    name: "Steel & Metal",
-  },
-  {
-    id: "paints",
-    path: "/shop?category=paints",
-    name: "Paints & Finishes",
-  },
-  {
-    id: "electrical",
-    path: "/shop?category=electrical",
-    name: "Electrical & Lighting",
-  },
-  {
-    id: "tiles",
-    path: "/shop?category=tiles",
-    name: "Tiles",
-  },
+  ...categories.map((category) => ({
+    id: category.id,
+    path: `/shop?category=${category.slug}`,
+    name: category.name,
+  })),
+];
+
+const linksAfterShop = [
   {
     id: "about",
     path: "/about",
@@ -72,6 +63,28 @@ const links = [
   },
 ];
 
+function MobileLink({
+  href,
+  name,
+  onClick,
+}: {
+  href: string;
+  name: string;
+  onClick: () => void;
+}) {
+  return (
+    <li className="border-b border-[#E8ECEF]">
+      <Link
+        href={href}
+        onClick={onClick}
+        className="block py-4 font-inter text-sm font-medium text-[#141718]"
+      >
+        {name}
+      </Link>
+    </li>
+  );
+}
+
 export default function NavMobile({
   onClick,
   open,
@@ -79,6 +92,22 @@ export default function NavMobile({
   onClick: () => void;
   open: boolean;
 }) {
+  const [shopOpen, setShopOpen] = useState(false);
+  const mounted = useMounted();
+  const cartCount = useCartProductsStore((state) =>
+    mounted && state.hydrated
+      ? state.products.reduce((sum, product) => sum + product.quantity, 0)
+      : 0,
+  );
+  const wishlistCount = useWishlistStore((state) =>
+    mounted && state.hydrated ? state.products.length : 0,
+  );
+
+  const closeMenu = () => {
+    setShopOpen(false);
+    onClick();
+  };
+
   return (
     <div
       className={cn(
@@ -91,7 +120,7 @@ export default function NavMobile({
           <div className="flex items-center justify-between">
             <Logo variant="menu" />
 
-            <button onClick={onClick} aria-label="Close menu">
+            <button onClick={closeMenu} aria-label="Close menu">
               <CloseIcon className="w-6" />
             </button>
           </div>
@@ -108,19 +137,67 @@ export default function NavMobile({
             />
           </div>
           <ul className="grid grid-cols-1">
-            {links.map((link) => (
-              <li
+            {linksBeforeShop.map((link) => (
+              <MobileLink
                 key={link.id}
-                className="border-b border-[#E8ECEF] first:pt-0"
-              >
+                href={link.path}
+                name={link.name}
+                onClick={closeMenu}
+              />
+            ))}
+
+            <li className="border-b border-[#E8ECEF]">
+              <div className="flex items-center">
                 <Link
-                  href={link.path}
-                  onClick={onClick}
-                  className="block py-4 font-inter text-sm font-medium text-[#141718]"
+                  href="/shop"
+                  onClick={closeMenu}
+                  className="flex-1 py-4 font-inter text-sm font-medium text-[#141718]"
                 >
-                  {link.name}
+                  Shop
                 </Link>
-              </li>
+                <button
+                  type="button"
+                  onClick={() => setShopOpen((value) => !value)}
+                  aria-label={shopOpen ? "Hide shop categories" : "Show shop categories"}
+                  aria-expanded={shopOpen}
+                  aria-controls="mobile-shop-categories"
+                  className="flex h-12 w-12 items-center justify-center"
+                >
+                  <DropdownIcon
+                    className={cn(
+                      "h-[18px] w-[18px] transition-transform duration-200",
+                      shopOpen && "rotate-180",
+                    )}
+                  />
+                </button>
+              </div>
+
+              <ul
+                id="mobile-shop-categories"
+                hidden={!shopOpen}
+                className="mb-3 ml-3 border-l border-[#E8ECEF] pl-4"
+              >
+                {shopCategories.map((category) => (
+                  <li key={category.id}>
+                    <Link
+                      href={category.path}
+                      onClick={closeMenu}
+                      className="block py-2.5 font-inter text-sm text-[#141718] hover:text-[#0B3D91]"
+                    >
+                      {category.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </li>
+
+            {linksAfterShop.map((link) => (
+              <MobileLink
+                key={link.id}
+                href={link.path}
+                name={link.name}
+                onClick={closeMenu}
+              />
             ))}
           </ul>
         </div>
@@ -130,7 +207,7 @@ export default function NavMobile({
             <li>
               <Link
                 href="/cart"
-                onClick={onClick}
+                onClick={closeMenu}
                 className="flex items-center justify-between border-b border-[#E8ECEF] py-4"
               >
                 <span className="font-inter text-sm font-medium text-[#141718]">
@@ -139,14 +216,14 @@ export default function NavMobile({
 
                 <div className="flex items-center gap-1.5">
                   <CartIcon className="w-6" />
-                  <NotificationCount count={6} />
+                  <NotificationCount count={cartCount} />
                 </div>
               </Link>
             </li>
             <li>
               <Link
-                href="/cart"
-                onClick={onClick}
+                href="/wishlist"
+                onClick={closeMenu}
                 className="flex items-center justify-between border-b border-[#E8ECEF] py-4"
               >
                 <span className="font-inter text-sm font-medium text-[#141718]">
@@ -155,7 +232,7 @@ export default function NavMobile({
 
                 <div className="flex items-center gap-1.5">
                   <WishlistIcon className="w-6" />
-                  <NotificationCount count={12} />
+                  <NotificationCount count={wishlistCount} />
                 </div>
               </Link>
             </li>
@@ -163,13 +240,13 @@ export default function NavMobile({
 
           <Link
             href={`tel:${COMPANY_PHONE}`}
-            onClick={onClick}
+            onClick={closeMenu}
             className="border-b-2 border-[#0B3D91] pb-1 font-inter text-sm font-medium text-[#141718]"
           >
             Call {COMPANY_PHONE}
           </Link>
 
-          <Link href="/sign-in" onClick={onClick}>
+          <Link href="/sign-in" onClick={closeMenu}>
             <Button width="full" fontSize="lg" className="py-2.5">
               Sign In
             </Button>
@@ -183,7 +260,7 @@ export default function NavMobile({
         </div>
       </div>
 
-      <div className="h-full bg-black/30" onClick={onClick}></div>
+      <div className="h-full bg-black/30" onClick={closeMenu}></div>
     </div>
   );
 }

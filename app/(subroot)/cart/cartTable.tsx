@@ -3,9 +3,12 @@
 // ui
 import CartItem from "@/app/(subroot)/cart/cartItem";
 import { useCartProductsStore } from "@/stores/zustand";
+import { useMounted } from "@/hooks/useMounted";
 
 const CartTable = () => {
-  const cartProducts = useCartProductsStore((state) => state.products);
+  const mounted = useMounted();
+  const storedProducts = useCartProductsStore((state) => state.products);
+  const cartProducts = mounted ? storedProducts : [];
 
   return (
     <table className="h-fit w-full">
@@ -27,6 +30,13 @@ const CartTable = () => {
       </thead>
 
       <tbody>
+        {mounted && cartProducts.length === 0 && (
+          <tr>
+            <td colSpan={5} className="py-10 text-center font-inter text-base text-[#6C7275]">
+              Your cart is empty.
+            </td>
+          </tr>
+        )}
         {cartProducts.map((cart) => (
           <tr
             key={cart.id}

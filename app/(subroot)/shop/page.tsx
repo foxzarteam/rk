@@ -139,9 +139,9 @@ export default function Page({
             </Text>
           </div>
         ) : (
-          <div className="relative w-full bg-[#2CFF05]">
-            <div className="mx-auto flex w-full max-w-[1440px] flex-col items-center gap-6 px-4 py-8 sm:px-8 lg:flex-row lg:justify-between lg:py-10">
-              <div className="flex w-full flex-col items-center gap-3 text-center lg:items-start lg:text-left">
+          <div className="relative w-full bg-[#FF5F1F]">
+            <div className="mx-auto flex w-full max-w-[1440px] flex-col items-center gap-3 px-4 pt-5 sm:px-8 lg:flex-row lg:items-stretch lg:justify-between lg:gap-6 lg:pt-5">
+              <div className="flex w-full flex-col items-center gap-2 pb-5 text-center lg:items-start lg:justify-center lg:text-left">
                 <div className="flex items-center gap-4">
                   <Text
                     size="sm"
@@ -169,8 +169,8 @@ export default function Page({
                 height={1412}
                 alt="Hardware and paints"
                 priority
-                sizes="(max-width: 640px) 220px, 280px"
-                className="h-auto w-full max-w-[220px] object-contain sm:max-w-[260px] lg:max-w-[280px]"
+                sizes="(max-width: 640px) 170px, (max-width: 1024px) 200px, 230px"
+                className="h-auto w-44 shrink-0 self-end object-contain object-bottom sm:w-52 lg:w-56"
               />
             </div>
           </div>

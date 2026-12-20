@@ -19,6 +19,10 @@ import {
   useProductCardContext,
 } from "@/hooks/productCardContext";
 
+// stores
+import { useCartProductsStore, useWishlistStore } from "@/stores/zustand";
+import { useMounted } from "@/hooks/useMounted";
+
 export type ProductDataProps = {
   data: {
     id: number;
@@ -76,7 +80,7 @@ const badgeVariants = cva(
     variants: {
       intent: {
         default: "bg-[#0B3D91] text-white",
-        discount: "bg-[#2CFF05] text-[#141718]",
+        discount: "bg-[#FF5F1F] text-[#141718]",
       },
     },
     defaultVariants: {
@@ -106,17 +110,44 @@ type WishlistButtonProps = React.HTMLAttributes<HTMLButtonElement>;
 
 const WishlistButton: React.FC<WishlistButtonProps> = ({
   className,
+  onClick,
   ...props
 }) => {
+  const product = useProductCardContext();
+  const mounted = useMounted();
+  const isSaved = useWishlistStore((state) =>
+    state.products.some((item) => item.id === product.id),
+  );
+  const saved = mounted && isSaved;
+  const toggleProduct = useWishlistStore((state) => state.toggleProduct);
+
   return (
     <button
+      type="button"
+      aria-label={saved ? `Remove ${product.name} from wishlist` : `Add ${product.name} to wishlist`}
+      aria-pressed={saved}
       className={cn(
-        "shadow-[rgba(15, 15, 15, 0.12)] flex h-8 w-8 items-center justify-center rounded-full bg-white opacity-0 shadow-md transition-opacity duration-100 ease-out group-hover:opacity-100",
+        "shadow-[rgba(15, 15, 15, 0.12)] flex h-8 w-8 items-center justify-center rounded-full bg-white shadow-md transition-colors duration-100 ease-out",
         className,
       )}
+      onClick={(event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        toggleProduct({
+          id: product.id,
+          image: product.image,
+          name: product.name,
+          price: product.price,
+        });
+        onClick?.(event);
+      }}
       {...props}
     >
-      <WishlistIcon className="h-5 w-5" />
+      <WishlistIcon
+        className="h-5 w-5"
+        fill={saved ? "#FF5F1F" : "none"}
+        stroke={saved ? "#FF5F1F" : "#141718"}
+      />
     </button>
   );
 };
@@ -125,20 +156,85 @@ const Button: React.FC<ButtonProps> = ({ children, ...props }) => {
   return <ButtonPrimitive {...props}>{children}</ButtonPrimitive>;
 };
 
+const WishlistAction: React.FC = () => {
+  const product = useProductCardContext();
+  const mounted = useMounted();
+  const isSaved = useWishlistStore((state) =>
+    state.products.some((item) => item.id === product.id),
+  );
+  const saved = mounted && isSaved;
+  const toggleProduct = useWishlistStore((state) => state.toggleProduct);
+
+  return (
+    <ButtonPrimitive
+      type="button"
+      variant="ghost"
+      width="full"
+      fontSize="sm"
+      aria-pressed={saved}
+      className="flex items-center justify-center gap-1 border border-[#141718] lg:text-base"
+      onClick={() =>
+        toggleProduct({
+          id: product.id,
+          image: product.image,
+          name: product.name,
+          price: product.price,
+        })
+      }
+    >
+      <WishlistIcon
+        fill={saved ? "#FF5F1F" : "none"}
+        stroke={saved ? "#FF5F1F" : "#141718"}
+        className="h-5 w-5"
+      />
+      {saved ? "In wishlist" : "Wishlist"}
+    </ButtonPrimitive>
+  );
+};
+
+const AddToCart: React.FC<ButtonProps> = ({ children, onClick, ...props }) => {
+  const product = useProductCardContext();
+  const addProduct = useCartProductsStore((state) => state.addProduct);
+  const [added, setAdded] = React.useState(false);
+
+  return (
+    <ButtonPrimitive
+      type="button"
+      {...props}
+      onClick={(event) => {
+        addProduct({
+          id: product.id,
+          image: product.image,
+          name: product.name,
+          price: product.price,
+          color: "Standard",
+        });
+        setAdded(true);
+        window.setTimeout(() => setAdded(false), 1400);
+        onClick?.(event);
+      }}
+    >
+      {added ? "Added to cart" : children || "Add to cart"}
+    </ButtonPrimitive>
+  );
+};
+
 type ImageProps = Omit<NextImageProps, "src" | "alt" | "width" | "height">;
 
 const Image: React.FC<ImageProps> = ({ className, ...props }) => {
   const { image } = useProductCardContext();
 
   return (
-    <NextImage
-      src={image.src}
-      alt={image.alt}
-      fill
-      sizes="(max-width: 768px) 50vw, (max-width: 1280px) 25vw, 231px"
-      className={cn("z-0 object-cover", className)}
-      {...props}
-    />
+    <span className="absolute inset-0">
+      <NextImage
+        src={image.src}
+        alt={image.alt}
+        fill
+        sizes="(max-width: 768px) 50vw, (max-width: 1280px) 25vw, 231px"
+        className={cn("z-0 object-cover", className)}
+        {...props}
+      />
+    </span>
   );
 };
 
@@ -229,6 +325,8 @@ export {
   ThumbnailBadge,
   Badge,
   WishlistButton,
+  WishlistAction,
+  AddToCart,
   Image,
   Button,
   Content,

@@ -19,6 +19,9 @@ import NavMobile from "@/ui/navbar/navMobile";
 
 // lib
 import { COMPANY_PHONE } from "@/lib/company";
+import { useCartProductsStore, useWishlistStore } from "@/stores/zustand";
+import { useMounted } from "@/hooks/useMounted";
+import { WishlistIcon } from "@/ui/assets/svg";
 
 interface NavbarProps {}
 
@@ -27,6 +30,15 @@ const Navbar: React.FC<NavbarProps> = () => {
   const headerRef = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState<boolean>(false);
   const [headerHeight, setHeaderHeight] = useState<number>(72);
+  const mounted = useMounted();
+  const cartCount = useCartProductsStore((state) =>
+    mounted && state.hydrated
+      ? state.products.reduce((sum, product) => sum + product.quantity, 0)
+      : 0,
+  );
+  const wishlistCount = useWishlistStore((state) =>
+    mounted && state.hydrated ? state.products.length : 0,
+  );
 
   useEffect(() => {
     setOpen(false);
@@ -93,12 +105,20 @@ const Navbar: React.FC<NavbarProps> = () => {
               <UserIcon />
             </Link>
             <Link
+              href="/wishlist"
+              aria-label={`Wishlist, ${wishlistCount} items`}
+              className="hidden items-center gap-1 md:flex"
+            >
+              <WishlistIcon className="w-6" />
+              <NotificationCount count={wishlistCount} />
+            </Link>
+            <Link
               href="/cart"
-              aria-label="Cart"
+              aria-label={`Cart, ${cartCount} items`}
               className="flex items-center gap-1"
             >
               <CartIcon className="w-6" />
-              <NotificationCount count={2} />
+              <NotificationCount count={cartCount} />
             </Link>
           </div>
         </nav>

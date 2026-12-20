@@ -5,44 +5,15 @@ import Image from "next/image";
 
 // ui
 import DeliveryOption from "@/app/(subroot)/checkout/deliveryOption";
-
-const orders = [
-  {
-    id: 1,
-    image: {
-      src: "/images/cement-1.jpg",
-      alt: "OPC Cement 50kg Bag",
-    },
-    name: "OPC Cement 50kg Bag",
-    quantity: 2,
-    price: "₹380",
-    color: "50 kg",
-  },
-  {
-    id: 2,
-    image: {
-      src: "/images/paints-1.jpg",
-      alt: "Interior Emulsion Paint 20L",
-    },
-    name: "Interior Emulsion Paint 20L",
-    quantity: 1,
-    price: "₹4,200",
-    color: "White",
-  },
-  {
-    id: 3,
-    image: {
-      src: "/images/tiles-1.jpg",
-      alt: "Ceramic Floor Tiles 2x2 ft",
-    },
-    name: "Ceramic Floor Tiles 2x2 ft",
-    quantity: 3,
-    price: "₹980",
-    color: "Glossy",
-  },
-];
+import { formatCurrency } from "@/lib/utils";
+import { useCartProductsStore, type CartProductItem } from "@/stores/zustand";
+import { useMounted } from "@/hooks/useMounted";
 
 const CheckoutOrders = () => {
+  const mounted = useMounted();
+  const storedOrders = useCartProductsStore((state) => state.products);
+  const orders = mounted ? storedOrders : [];
+
   return (
     <div className="space-y-6 rounded-md border border-[#6C7275] p-6">
       <p className="font-poppins text-lg font-semibold text-[#141718]">
@@ -50,6 +21,11 @@ const CheckoutOrders = () => {
       </p>
 
       <div>
+        {mounted && orders.length === 0 && (
+          <p className="font-inter text-sm text-[#6C7275]">
+            Your cart is empty.
+          </p>
+        )}
         {orders.map((order) => (
           <OrderItem key={order.id} data={order} />
         ))}
@@ -58,7 +34,7 @@ const CheckoutOrders = () => {
   );
 };
 
-const OrderItem = ({ data }: { data: (typeof orders)[0] }) => {
+const OrderItem = ({ data }: { data: CartProductItem }) => {
   return (
     <div className="flex flex-col gap-4 border-b border-[#E8ECEF] py-3 first:pt-0 last:border-b-0 last:pb-0">
       <div className="flex items-center gap-4">
@@ -77,12 +53,12 @@ const OrderItem = ({ data }: { data: (typeof orders)[0] }) => {
               {data.name}
             </p>
             <p className="hidden min-w-max font-inter text-sm font-semibold text-[#141718] sm:block">
-              {data.quantity} x {data.price}
+              {data.quantity} x {formatCurrency(data.price)}
             </p>
           </div>
 
           <p className="font-inter text-sm font-semibold text-[#141718] sm:hidden">
-            {data.quantity} x {data.price}
+            {data.quantity} x {formatCurrency(data.price)}
           </p>
 
           <p className="font-inter text-xs font-normal text-[#6C7275]">

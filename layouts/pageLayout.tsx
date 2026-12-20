@@ -4,6 +4,7 @@ import Footer from "@/ui/footer";
 
 // hooks
 import { RootContextProvider } from "@/hooks/rootContext";
+import StoreHydration from "@/components/storeHydration";
 
 interface PageLayoutProps {
   root: boolean;
@@ -13,6 +14,7 @@ interface PageLayoutProps {
 export default function PageLayout({ root, children }: PageLayoutProps) {
   return (
     <>
+      <StoreHydration />
       <RootContextProvider root={root}>
         <Navbar />
       </RootContextProvider>

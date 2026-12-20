@@ -10,31 +10,32 @@ import { COMPANY_NAME, COMPANY_PHONE } from "@/lib/company";
 
 export default function Page() {
   return (
-    <SectionLayout>
-      <div className="px-4 py-10 sm:px-8 lg:py-16">
-        <div className="relative mb-10 overflow-hidden rounded-lg border-b-4 border-[#0B3D91]">
-          <div className="relative min-h-[220px] sm:h-[320px]">
-            <Image
-              src="/images/auth.jpg"
-              alt="Hardware and paints stock at the store"
-              fill
-              priority
-              sizes="100vw"
-              className="object-cover"
-            />
-            <div className="absolute inset-0 bg-black/50" />
-            <div className="relative z-10 flex h-full min-h-[220px] flex-col items-center justify-center gap-3 px-4 py-12 text-center sm:min-h-[320px]">
-              <Heading as="h1" intent="shop-page" className="text-white">
-                About Us
-              </Heading>
-              <Text className="max-w-[640px] text-white lg:text-lg">
-                {COMPANY_NAME} supplies cement, steel, paints, electricals, and
-                tiles for homes, shops, and construction sites.
-              </Text>
-            </div>
+    <>
+      <section className="relative w-full overflow-hidden border-b-4 border-[#0B3D91]">
+        <div className="relative min-h-[220px] w-full sm:h-[320px]">
+          <Image
+            src="/images/auth.jpg"
+            alt="Hardware and paints stock at the store"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-black/50" />
+          <div className="relative z-10 flex h-full min-h-[220px] flex-col items-center justify-center gap-3 px-4 py-12 text-center sm:min-h-[320px]">
+            <Heading as="h1" intent="shop-page" className="text-white">
+              About Us
+            </Heading>
+            <Text className="max-w-[640px] text-white lg:text-lg">
+              {COMPANY_NAME} supplies cement, steel, paints, electricals, and
+              tiles for homes, shops, and construction sites.
+            </Text>
           </div>
         </div>
+      </section>
 
+      <SectionLayout>
+        <div className="px-4 py-10 sm:px-8 lg:py-16">
         <div className="mx-auto grid max-w-[1100px] gap-10 lg:grid-cols-2 lg:items-center">
           <div className="space-y-4">
             <Heading as="h2" intent="base-section">
@@ -104,7 +105,8 @@ export default function Page() {
             ))}
           </div>
         </div>
-      </div>
-    </SectionLayout>
+        </div>
+      </SectionLayout>
+    </>
   );
 }

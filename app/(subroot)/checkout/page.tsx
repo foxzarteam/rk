@@ -9,6 +9,8 @@ import SectionLayout from "@/layouts/sectionLayout";
 import { DiscountIcon } from "@/ui/assets/svg";
 import PaymentMethod from "@/app/(subroot)/checkout/checkoutPaymentMethod";
 import CheckoutOrders from "@/app/(subroot)/checkout/checkoutOrders";
+import CheckoutTotals from "@/app/(subroot)/checkout/checkoutTotals";
+import { COMPANY_ADDRESS, COMPANY_PHONE } from "@/lib/company";
 
 export default function Page() {
   return (
@@ -63,8 +65,8 @@ export default function Page() {
               </div>
 
               <p className="font-inter text-sm font-normal text-[#6C7275]">
-                Site delivery and shop pickup available. Call 8540943734 for
-                the current store address.
+                Site delivery and shop pickup available. Shop address:{" "}
+                {COMPANY_ADDRESS}. Call {COMPANY_PHONE}.
               </p>
 
               <button className="h-10 rounded-md bg-[#0B3D91] px-6 font-inter text-sm font-medium text-white hover:bg-[#082F73]">
@@ -116,22 +118,7 @@ export default function Page() {
                   Free
                 </p>
               </div>
-              <div className="flex items-center justify-between py-3">
-                <p className="font-inter text-sm font-normal text-[#141718]">
-                  Subtotal
-                </p>
-                <p className="font-inter text-sm font-semibold text-[#141718]">
-                  ₹7,900
-                </p>
-              </div>
-              <div className="flex items-center justify-between py-3">
-                <p className="font-poppins text-lg font-semibold text-[#141718]">
-                  Total
-                </p>
-                <p className="font-poppins text-lg font-semibold text-[#141718]">
-                  ₹7,900
-                </p>
-              </div>
+              <CheckoutTotals />
             </div>
           </div>
 

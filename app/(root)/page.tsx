@@ -10,6 +10,7 @@ import Button from "@/ui/button";
 import Heading from "@/ui/head";
 import Text from "@/ui/text";
 import CatalogSlider from "@/ui/slider/catalogSlider";
+import OfferCountdown from "@/ui/offerCountdown";
 import * as ProductCard from "@/ui/card/productCard";
 import {
   ArrowRightIcon,
@@ -22,14 +23,14 @@ import {
 // data
 import products from "@/data/product.json";
 import { categories } from "@/lib/categories";
-import { COMPANY_NAME, COMPANY_PHONE } from "@/lib/company";
+import { COMPANY_ADDRESS, COMPANY_NAME, COMPANY_PHONE } from "@/lib/company";
 
 export default function Home() {
   return (
     <>
       {/* Hero section */}
       <SectionLayout
-        bg="bg-[#2CFF05]"
+        bg="bg-[#FF5F1F]"
         className="flex flex-col items-center justify-between lg:grid lg:grid-cols-2 lg:pt-8"
       >
         {/* Text content */}
@@ -67,19 +68,57 @@ export default function Home() {
         </div>
       </SectionLayout>
 
-      {/* Product section */}
+      {/* Best seller section */}
       <SectionLayout>
-        <div className="space-y-6 p-4 sm:space-y-10 sm:p-8">
+        <div className="space-y-4 px-4 py-10 sm:space-y-8 sm:px-8 md:space-y-12">
           <Heading
             as="h2"
             intent="base-section"
             className="text-center md:text-left"
           >
-            New Arrivals
+            Best Seller
           </Heading>
 
-          {/* catalog product slider */}
-          <CatalogSlider />
+          <div className="grid grid-cols-2 gap-x-2 gap-y-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8 xl:grid-cols-5">
+            {products.slice(0, 8).map((product) => (
+              <ProductCard.Root key={product.id} data={product}>
+                <ProductCard.Thumbnail>
+                  <ProductCard.ThumbnailBadge>
+                    <ProductCard.Badge>new</ProductCard.Badge>
+                    <ProductCard.WishlistButton />
+                  </ProductCard.ThumbnailBadge>
+
+                  <Link href={`/products/${product.id}`}>
+                    <ProductCard.Image />
+                  </Link>
+                </ProductCard.Thumbnail>
+
+                <Link href={`/products/${product.id}`}>
+                  <ProductCard.Content>
+                    <ProductCard.Ratings />
+                    <ProductCard.Name />
+                    <ProductCard.Price />
+                  </ProductCard.Content>
+                </Link>
+                <ProductCard.AddToCart
+                  width="full"
+                  fontSize="sm"
+                  className="px-3 py-2"
+                >
+                  Add to cart
+                </ProductCard.AddToCart>
+              </ProductCard.Root>
+            ))}
+          </div>
+
+          <div className="flex justify-center">
+            <Link
+              href="/shop"
+              className="inline-flex items-center justify-center rounded-lg bg-[#0B3D91] px-10 py-2.5 font-inter text-base font-medium text-white transition-colors duration-100 hover:bg-[#082F73]"
+            >
+              View All
+            </Link>
+          </div>
         </div>
       </SectionLayout>
 
@@ -124,41 +163,19 @@ export default function Home() {
         </div>
       </SectionLayout>
 
-      {/* Best seller section */}
+      {/* Product section */}
       <SectionLayout>
-        <div className="space-y-4 px-4 py-10 sm:space-y-8 sm:px-8 md:space-y-12 lg:pb-24">
+        <div className="space-y-6 p-4 sm:space-y-10 sm:p-8 lg:pb-24">
           <Heading
             as="h2"
             intent="base-section"
             className="text-center md:text-left"
           >
-            Best Seller
+            New Arrivals
           </Heading>
 
-          <div className="grid grid-cols-2 gap-x-2 gap-y-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8 xl:grid-cols-5">
-            {products.map((product) => (
-              <ProductCard.Root key={product.id} data={product}>
-                <ProductCard.Thumbnail>
-                  <ProductCard.ThumbnailBadge>
-                    <ProductCard.Badge>new</ProductCard.Badge>
-                    <ProductCard.WishlistButton />
-                  </ProductCard.ThumbnailBadge>
-
-                  <Link href={`/products/${product.id}`}>
-                    <ProductCard.Image />
-                  </Link>
-                </ProductCard.Thumbnail>
-
-                <Link href={`/products/${product.id}`}>
-                  <ProductCard.Content>
-                    <ProductCard.Ratings />
-                    <ProductCard.Name />
-                    <ProductCard.Price />
-                  </ProductCard.Content>
-                </Link>
-              </ProductCard.Root>
-            ))}
-          </div>
+          {/* catalog product slider */}
+          <CatalogSlider />
         </div>
       </SectionLayout>
 
@@ -175,7 +192,7 @@ export default function Home() {
           />
         </div>
 
-        <div className="order-1 w-full bg-[#2CFF05] md:order-2">
+        <div className="order-1 w-full bg-[#FF5F1F] md:order-2">
           <div className="w-full max-w-[720px] space-y-6 p-4 sm:p-8">
             <div className="space-y-4">
               <Text weight={700} transform="uppercase" color="blue">
@@ -190,68 +207,7 @@ export default function Home() {
             </div>
             <div className="space-y-3">
               <Text>Offer expires in:</Text>
-              <div className="flex flex-wrap gap-3 sm:gap-4">
-                <div className="w-fit">
-                  <div className="flex h-12 w-12 items-center justify-center bg-white sm:h-[60px] sm:w-[60px]">
-                    <Text
-                      size="3xl"
-                      weight={500}
-                      family="poppins"
-                      color="black/800"
-                    >
-                      02
-                    </Text>
-                  </div>
-                  <Text size="xs" color="black/800" className="text-center">
-                    Days
-                  </Text>
-                </div>
-                <div className="w-fit">
-                  <div className="flex h-12 w-12 items-center justify-center bg-white sm:h-[60px] sm:w-[60px]">
-                    <Text
-                      size="3xl"
-                      weight={500}
-                      family="poppins"
-                      color="black/800"
-                    >
-                      12
-                    </Text>
-                  </div>
-                  <Text size="xs" color="black/800" className="text-center">
-                    Hours
-                  </Text>
-                </div>
-                <div className="w-fit">
-                  <div className="flex h-12 w-12 items-center justify-center bg-white sm:h-[60px] sm:w-[60px]">
-                    <Text
-                      size="3xl"
-                      weight={500}
-                      family="poppins"
-                      color="black/800"
-                    >
-                      45
-                    </Text>
-                  </div>
-                  <Text size="xs" color="black/800" className="text-center">
-                    Minutes
-                  </Text>
-                </div>
-                <div className="w-fit">
-                  <div className="flex h-12 w-12 items-center justify-center bg-white sm:h-[60px] sm:w-[60px]">
-                    <Text
-                      size="3xl"
-                      weight={500}
-                      family="poppins"
-                      color="black/800"
-                    >
-                      05
-                    </Text>
-                  </div>
-                  <Text size="xs" color="black/800" className="text-center">
-                    Seconds
-                  </Text>
-                </div>
-              </div>
+              <OfferCountdown />
             </div>
             <Link href="/shop">
               <Button fontSize="sm" className="py-1.5 md:text-base">
@@ -354,6 +310,7 @@ export default function Home() {
             <Text size="xl" weight={500} family="poppins" color="gray">
               {COMPANY_NAME}
             </Text>
+            <Text size="sm">{COMPANY_ADDRESS}</Text>
           </div>
         </div>
       </SectionLayout>
