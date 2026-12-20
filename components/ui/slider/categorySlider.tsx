@@ -29,7 +29,7 @@ export default function CategorySlider() {
     },
     slides: {
       spacing: 8,
-      perView: 4,
+      perView: 1,
     },
     mode: "snap",
     breakpoints: {
@@ -65,7 +65,7 @@ export default function CategorySlider() {
           <button
             type="button"
             onClick={() => instanceRef.current?.prev()}
-            className="absolute left-2 top-1/2 z-10 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow sm:flex sm:h-10 sm:w-10"
+            className="absolute left-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow sm:h-10 sm:w-10"
             aria-label="Previous categories"
           >
             <ChevronLeft className="h-5 w-5 sm:h-6 sm:w-6" />
@@ -73,7 +73,7 @@ export default function CategorySlider() {
           <button
             type="button"
             onClick={() => instanceRef.current?.next()}
-            className="absolute right-2 top-1/2 z-10 hidden h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow sm:flex sm:h-10 sm:w-10"
+            className="absolute right-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow sm:h-10 sm:w-10"
             aria-label="Next categories"
           >
             <ChevronRight className="h-5 w-5 sm:h-6 sm:w-6" />
@@ -91,27 +91,27 @@ export default function CategorySlider() {
             <Link
               href={`/shop?category=${category.slug}`}
               tabIndex={index >= categories.length ? -1 : undefined}
-              className="group relative block min-h-[180px] overflow-hidden rounded-lg bg-[#F3F5F7] sm:min-h-[220px]"
+              className="group relative block min-h-[220px] overflow-hidden rounded-lg bg-[#F3F5F7]"
             >
               <Image
                 src={category.image}
                 alt={category.name}
                 fill
-                sizes="25vw"
+                sizes="(max-width: 640px) 100vw, 25vw"
                 className="object-cover transition-transform duration-300 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-              <div className="absolute inset-x-0 bottom-0 space-y-1 p-1.5 text-white sm:p-4">
+              <div className="absolute inset-x-0 bottom-0 space-y-1 p-4 text-white">
                 <Heading
                   as="h3"
                   intent="collection-card"
-                  className="text-[10px] leading-tight text-white sm:text-[14px] md:text-[17px]"
+                  className="text-[11px] leading-tight text-white sm:text-[14px] md:text-[17px]"
                 >
                   {category.name}
                 </Heading>
-                <span className="flex w-fit items-center gap-0.5 whitespace-nowrap border-b border-white text-[10px] sm:gap-1 sm:text-sm">
+                <span className="flex w-fit items-center gap-1 whitespace-nowrap border-b border-white text-sm">
                   Shop now{" "}
-                  <ArrowRightIcon stroke="#ffffff" className="h-3 w-3 sm:h-4 sm:w-4" />
+                  <ArrowRightIcon stroke="#ffffff" className="h-4 w-4" />
                 </span>
               </div>
             </Link>

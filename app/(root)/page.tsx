@@ -183,53 +183,6 @@ export default function Home() {
         </div>
       </SectionLayout>
 
-      {/* Promotion section */}
-      <div className="relative grid overflow-hidden lg:grid-cols-2">
-        <div className="relative aspect-[16/9] w-full">
-          <Image
-            src="/images/promo.jpg"
-            alt="Radhekrishna Hardware and Paints storefront"
-            fill
-            sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover"
-          />
-        </div>
-
-        <div className="order-1 flex w-full items-center bg-[#FFDE21] lg:absolute lg:inset-y-0 lg:right-0 lg:order-2 lg:w-1/2 lg:overflow-hidden">
-          <div className="w-full max-w-[720px] space-y-6 p-4 sm:p-8 lg:space-y-3 lg:p-5 xl:space-y-4 xl:p-8">
-            <div className="space-y-4 lg:space-y-2">
-              <Text
-                weight={700}
-                transform="uppercase"
-                color="blue"
-                className="lg:text-sm"
-              >
-                promotion
-              </Text>
-              <Heading
-                as="h2"
-                intent="base-section"
-                className="lg:text-[26px] lg:leading-tight xl:text-[34px]"
-              >
-                Site supply deals this week
-              </Heading>
-              <Text size="sm">
-                Cement, steel, paints, and tiles ready for home and construction orders.
-              </Text>
-            </div>
-            <div className="space-y-3 lg:space-y-2">
-              <Text className="lg:text-sm">Offer expires in:</Text>
-              <OfferCountdown />
-            </div>
-            <Link href="/shop">
-              <Button fontSize="sm" className="py-1.5 md:text-base lg:py-1 lg:text-sm xl:text-base">
-                Shop now
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </div>
-
       {/* Features section */}
       <SectionLayout>
         <div className="grid grid-cols-2 gap-x-2 gap-y-6 p-4 sm:p-8 md:grid-cols-4 lg:gap-6 lg:py-10">
@@ -326,6 +279,55 @@ export default function Home() {
           </div>
         </div>
       </SectionLayout>
+
+      {/* Promotion section */}
+      <div className="relative grid overflow-hidden lg:grid-cols-2">
+        <div className="relative aspect-[16/9] w-full">
+          <Image
+            src="/images/promo.jpg"
+            alt="Radhekrishna Hardware and Paints storefront"
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover"
+          />
+        </div>
+
+        <div className="order-1 flex w-full items-center bg-[#FFDE21] lg:absolute lg:inset-y-0 lg:right-0 lg:order-2 lg:w-1/2 lg:overflow-hidden">
+          <div className="w-full max-w-[720px] space-y-6 p-4 sm:p-8 lg:space-y-3 lg:p-5 xl:space-y-4 xl:p-8">
+            <div className="space-y-4 lg:space-y-2">
+              <Text
+                weight={700}
+                transform="uppercase"
+                color="blue"
+                className="lg:text-sm"
+              >
+                promotion
+              </Text>
+              <Heading
+                as="h2"
+                intent="base-section"
+                className="lg:text-[26px] lg:leading-tight xl:text-[34px]"
+              >
+                Site supply deals this week
+              </Heading>
+              <Text size="sm">
+                Cement, steel, paints, and tiles ready for home and construction orders.
+              </Text>
+            </div>
+            <div className="space-y-3 lg:space-y-2">
+              <Text className="lg:text-sm">Offer expires in:</Text>
+              <OfferCountdown />
+            </div>
+            <div className="pt-4 sm:pt-5">
+              <Link href="/shop" className="inline-block">
+                <Button fontSize="sm" className="py-1.5 md:text-base lg:py-1 lg:text-sm xl:text-base">
+                  Shop now
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </div>
     </>
   );
 }
