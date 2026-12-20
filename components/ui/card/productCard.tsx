@@ -80,7 +80,7 @@ const badgeVariants = cva(
     variants: {
       intent: {
         default: "bg-[#0B3D91] text-white",
-        discount: "bg-[#FF5F1F] text-[#141718]",
+        discount: "bg-[#FFDE21] text-[#141718]",
       },
     },
     defaultVariants: {
@@ -145,8 +145,8 @@ const WishlistButton: React.FC<WishlistButtonProps> = ({
     >
       <WishlistIcon
         className="h-5 w-5"
-        fill={saved ? "#FF5F1F" : "none"}
-        stroke={saved ? "#FF5F1F" : "#141718"}
+        fill={saved ? "#FFDE21" : "none"}
+        stroke="#141718"
       />
     </button>
   );
@@ -183,8 +183,8 @@ const WishlistAction: React.FC = () => {
       }
     >
       <WishlistIcon
-        fill={saved ? "#FF5F1F" : "none"}
-        stroke={saved ? "#FF5F1F" : "#141718"}
+        fill={saved ? "#FFDE21" : "none"}
+        stroke="#141718"
         className="h-5 w-5"
       />
       {saved ? "In wishlist" : "Wishlist"}

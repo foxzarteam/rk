@@ -57,8 +57,8 @@ export default function ContactForm() {
 
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent className="z-[140] w-[calc(100%-2rem)] max-w-[420px] gap-0 rounded-xl border-0 border-t-4 border-t-[#0B3D91] bg-white p-8 text-center shadow-2xl [&>button]:z-10">
-          <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-[#FF5F1F] ring-8 ring-[#FF5F1F]/15">
-            <Check className="h-8 w-8 text-white" strokeWidth={2.5} />
+          <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-[#FFDE21] ring-8 ring-[#FFDE21]/15">
+            <Check className="h-8 w-8 text-[#141718]" strokeWidth={2.5} />
           </div>
           <DialogTitle className="font-poppins text-2xl font-medium text-[#141718]">
             Message sent

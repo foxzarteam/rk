@@ -87,8 +87,8 @@ export default function ProductPurchase({ product, layout }: ProductPurchaseProp
       onClick={wishlist}
     >
       <WishlistIcon
-        stroke={saved ? "#FF5F1F" : "#141718"}
-        fill={saved ? "#FF5F1F" : "none"}
+        stroke="#141718"
+        fill={saved ? "#FFDE21" : "none"}
         className="h-4 w-4 lg:h-5 lg:w-5"
       />
       <span className="font-inter text-sm font-medium text-[#141718]">

@@ -30,7 +30,7 @@ export default function Home() {
     <>
       {/* Hero section */}
       <SectionLayout
-        bg="bg-[#FF5F1F]"
+        bg="bg-[#FFDE21]"
         className="flex flex-col items-center justify-between lg:grid lg:grid-cols-2 lg:pt-8"
       >
         {/* Text content */}
@@ -79,7 +79,7 @@ export default function Home() {
             Best Seller
           </Heading>
 
-          <div className="grid grid-cols-2 gap-x-2 gap-y-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8 xl:grid-cols-5">
+          <div className="grid grid-cols-2 gap-x-2 gap-y-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8">
             {products.slice(0, 8).map((product) => (
               <ProductCard.Root key={product.id} data={product}>
                 <ProductCard.Thumbnail>
@@ -192,7 +192,7 @@ export default function Home() {
           />
         </div>
 
-        <div className="order-1 w-full bg-[#FF5F1F] md:order-2">
+        <div className="order-1 w-full bg-[#FFDE21] md:order-2">
           <div className="w-full max-w-[720px] space-y-6 p-4 sm:p-8">
             <div className="space-y-4">
               <Text weight={700} transform="uppercase" color="blue">
