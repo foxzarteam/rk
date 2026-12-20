@@ -35,13 +35,13 @@ function pad(value: number) {
 function CountdownUnit({ value, label }: { value: string; label: string }) {
   return (
     <div className="w-fit">
-      <div className="flex h-12 w-12 items-center justify-center bg-white sm:h-[60px] sm:w-[60px]">
+      <div className="flex h-12 w-12 items-center justify-center bg-white sm:h-[60px] sm:w-[60px] lg:h-11 lg:w-11 xl:h-[52px] xl:w-[52px]">
         <Text
           size="3xl"
           weight={500}
           family="poppins"
           color="black/800"
-          className="tabular-nums"
+          className="tabular-nums lg:text-2xl xl:text-[28px]"
         >
           {value}
         </Text>
@@ -72,7 +72,7 @@ export default function OfferCountdown() {
 
   return (
     <div
-      className="flex flex-wrap gap-3 sm:gap-4"
+      className="flex flex-wrap gap-3 sm:gap-4 lg:gap-3"
       role="timer"
       aria-live="off"
       aria-label={
