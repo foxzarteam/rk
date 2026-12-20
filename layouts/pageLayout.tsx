@@ -1,6 +1,7 @@
 // ui
 import Navbar from "@/ui/navbar";
 import Footer from "@/ui/footer";
+import WhatsAppButton from "@/ui/whatsappButton";
 
 // hooks
 import { RootContextProvider } from "@/hooks/rootContext";
@@ -20,6 +21,7 @@ export default function PageLayout({ root, children }: PageLayoutProps) {
       </RootContextProvider>
       <main className="min-h-[60vh] w-full overflow-x-hidden">{children}</main>
       <Footer />
+      <WhatsAppButton />
     </>
   );
 }

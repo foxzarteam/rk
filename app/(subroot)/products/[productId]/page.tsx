@@ -55,7 +55,7 @@ export default async function Page({
                 </span>
               </div>
 
-              <h1 className="break-words font-poppins text-[28px] font-medium text-[#141718] sm:text-[34px] lg:text-[40px]">
+              <h1 className="break-words font-poppins text-[22px] font-medium text-[#141718] sm:text-[26px] lg:text-[30px]">
                 {product.name}
               </h1>
 

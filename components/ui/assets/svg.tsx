@@ -392,12 +392,12 @@ export const NotificationCount = ({
   count: number;
   className?: string;
 }) => {
-  const showCount = count >= 10 ? "9+" : `${count}`;
+  const showCount = `${count}`;
 
   return (
     <span
       className={cn(
-        "flex h-5 w-5 items-center justify-center overflow-hidden rounded-full bg-[#0B3D91] font-inter text-[10px] font-semibold text-white",
+        "flex h-5 min-w-5 items-center justify-center rounded-full bg-[#0B3D91] px-1 font-inter text-[10px] font-semibold tabular-nums text-white",
         className,
       )}
     >

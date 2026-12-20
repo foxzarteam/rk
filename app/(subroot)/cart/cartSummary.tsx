@@ -1,8 +1,10 @@
 "use client";
 
 // package
-import Link from "next/link";
 import { useState } from "react";
+
+// ui
+import EnquiryButton from "@/app/(subroot)/cart/enquiryButton";
 
 // lib
 import { cn, formatCurrency } from "@/lib/utils";
@@ -75,12 +77,7 @@ const CartSummary = () => {
           </div>
         </div>
 
-        <Link
-          href="/checkout"
-          className="block w-full rounded-lg bg-[#0B3D91] px-6 py-2.5 text-center font-inter text-lg font-medium text-white hover:bg-[#082F73]"
-        >
-          Checkout
-        </Link>
+        <EnquiryButton />
       </div>
       {/*       </div> */}
     </div>

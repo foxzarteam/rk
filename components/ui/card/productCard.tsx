@@ -3,12 +3,15 @@
 // package
 import React from "react";
 import { default as NextImage, ImageProps as NextImageProps } from "next/image";
+import Link from "next/link";
+import { Eye } from "lucide-react";
 import { VariantProps, cva } from "class-variance-authority";
 
 // ui
 import ButtonPrimitive, { ButtonProps } from "@/ui/button";
 import Text, { TextProps } from "@/ui/text";
 import { StarIcon, WishlistIcon } from "@/ui/assets/svg";
+import EnquiryButton from "@/ui/enquiryButton";
 
 // lib
 import { cn, formatCurrency, formatRating } from "@/lib/utils";
@@ -20,7 +23,7 @@ import {
 } from "@/hooks/productCardContext";
 
 // stores
-import { useCartProductsStore, useWishlistStore } from "@/stores/zustand";
+import { useWishlistStore } from "@/stores/zustand";
 import { useMounted } from "@/hooks/useMounted";
 
 export type ProductDataProps = {
@@ -192,30 +195,30 @@ const WishlistAction: React.FC = () => {
   );
 };
 
-const AddToCart: React.FC<ButtonProps> = ({ children, onClick, ...props }) => {
+/** Product cards link to the product page. Add to cart is only on the product page. */
+const AddToCart: React.FC<ButtonProps> = ({ className }) => {
   const product = useProductCardContext();
-  const addProduct = useCartProductsStore((state) => state.addProduct);
-  const [added, setAdded] = React.useState(false);
 
   return (
-    <ButtonPrimitive
-      type="button"
-      {...props}
-      onClick={(event) => {
-        addProduct({
-          id: product.id,
-          image: product.image,
-          name: product.name,
-          price: product.price,
-          color: "Standard",
-        });
-        setAdded(true);
-        window.setTimeout(() => setAdded(false), 1400);
-        onClick?.(event);
-      }}
-    >
-      {added ? "Added to cart" : children || "Add to cart"}
-    </ButtonPrimitive>
+    <div className="grid grid-cols-1 gap-2">
+      <Link
+        href={`/products/${product.id}`}
+        aria-label={`View ${product.name}`}
+        className={cn(
+          "flex w-full items-center justify-center gap-2 rounded-lg bg-[#0B3D91] px-3 py-2 font-inter text-sm font-medium text-white transition-colors duration-100 ease-in hover:bg-[#082F73]",
+          className,
+        )}
+      >
+        <Eye className="h-4 w-4" aria-hidden="true" />
+        View
+      </Link>
+      <EnquiryButton
+        productName={product.name}
+        showQuantity
+        showIcon
+        className="flex items-center justify-center gap-2 rounded-lg border border-[#0B3D91] bg-white px-3 py-2 text-sm text-[#0B3D91] hover:bg-[#0B3D91] hover:text-white"
+      />
+    </div>
   );
 };
 

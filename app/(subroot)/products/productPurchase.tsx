@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { MinusIcon, PlusIcon } from "lucide-react";
+import Link from "next/link";
+import { MinusIcon, PlusIcon, ShoppingBag } from "lucide-react";
 
 import Button from "@/ui/button";
+import EnquiryButton from "@/ui/enquiryButton";
 import { WishlistIcon } from "@/ui/assets/svg";
 import { useCartProductsStore, useWishlistStore } from "@/stores/zustand";
 import { useMounted } from "@/hooks/useMounted";
@@ -98,15 +100,31 @@ export default function ProductPurchase({ product, layout }: ProductPurchaseProp
   );
 
   const cartButton = (
-    <Button
-      type="button"
-      width="full"
-      fontSize="sm"
-      className="h-10 rounded lg:h-[52px] lg:text-base"
-      onClick={addToCart}
-    >
-      {added ? "Added to cart" : "Add to Cart"}
-    </Button>
+    <div className="grid grid-cols-1 gap-2">
+      <Button
+        type="button"
+        width="full"
+        fontSize="sm"
+        className="h-10 rounded lg:h-[52px] lg:text-base"
+        onClick={addToCart}
+      >
+        {added ? "Added to cart" : "Add to Cart"}
+      </Button>
+      <Link
+        href="/cart"
+        className="flex h-10 w-full items-center justify-center gap-2 rounded border border-[#0B3D91] bg-white px-3 font-inter text-sm font-medium text-[#0B3D91] transition-colors duration-100 hover:bg-[#0B3D91] hover:text-white lg:h-[52px] lg:text-base"
+      >
+        <ShoppingBag className="h-4 w-4 lg:h-5 lg:w-5" aria-hidden="true" />
+        View Cart
+      </Link>
+      <EnquiryButton
+        productName={product.name}
+        showQuantity
+        showIcon
+        defaultQuantity={quantity}
+        className="flex h-10 items-center justify-center rounded border border-[#0B3D91] bg-white px-3 py-2 text-sm text-[#0B3D91] hover:bg-[#0B3D91] hover:text-white lg:h-[52px] lg:text-base"
+      />
+    </div>
   );
 
   if (layout === "mobile") {
