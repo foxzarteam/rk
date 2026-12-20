@@ -64,10 +64,10 @@ export default function Page() {
             </div>
           </div>
 
-          <div className="relative h-[240px] overflow-hidden rounded-lg sm:h-[320px]">
+          <div className="relative aspect-[16/9] overflow-hidden rounded-lg">
             <Image
               src="/images/promo.jpg"
-              alt="Indian construction workers on a building site"
+              alt="Radhekrishna Hardware and Paints storefront"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"

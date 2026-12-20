@@ -180,19 +180,18 @@ export default function Home() {
       </SectionLayout>
 
       {/* Promotion section */}
-      <div className="grid overflow-hidden md:grid-cols-2 lg:h-full lg:max-h-[500px] lg:place-items-center">
-        <div className="w-full justify-end bg-gray-400 md:flex">
+      <div className="grid overflow-hidden lg:grid-cols-2">
+        <div className="relative aspect-[16/9] w-full">
           <Image
             src="/images/promo.jpg"
-            width={1400}
-            height={933}
-            alt="Indian construction workers on a building site"
+            alt="Radhekrishna Hardware and Paints storefront"
+            fill
             sizes="(max-width: 768px) 100vw, 50vw"
-            className="h-auto w-full object-cover lg:h-[500px] lg:w-full"
+            className="object-cover"
           />
         </div>
 
-        <div className="order-1 w-full bg-[#FFDE21] md:order-2">
+        <div className="order-1 flex w-full items-center bg-[#FFDE21] lg:order-2">
           <div className="w-full max-w-[720px] space-y-6 p-4 sm:p-8">
             <div className="space-y-4">
               <Text weight={700} transform="uppercase" color="blue">
@@ -295,22 +294,22 @@ export default function Home() {
       </SectionLayout>
 
       {/* Newsfeed section */}
-      <SectionLayout>
+      <SectionLayout bg="bg-[#0B3D91]">
         <div className="space-y-10 px-4 py-10 sm:px-8">
           <div className="space-y-4 text-center">
-            <Text weight={700} transform="uppercase" color="gray">
+            <Text weight={700} transform="uppercase" color="white/800">
               newsfeed
             </Text>
-            <Heading as="h2" intent="base-section">
+            <Heading as="h2" intent="base-section" className="text-white">
               From the store
             </Heading>
-            <Text size="sm">
+            <Text size="sm" color="white">
               Construction materials, paints, and hardware for local projects
             </Text>
-            <Text size="xl" weight={500} family="poppins" color="gray">
+            <Text size="xl" weight={500} family="poppins" color="white/800">
               {COMPANY_NAME}
             </Text>
-            <Text size="sm">{COMPANY_ADDRESS}</Text>
+            <Text size="sm" color="white">{COMPANY_ADDRESS}</Text>
           </div>
         </div>
       </SectionLayout>
