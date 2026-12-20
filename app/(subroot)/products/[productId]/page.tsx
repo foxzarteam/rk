@@ -34,7 +34,7 @@ export default async function Page({
   return (
     <SectionLayout>
       <div className="mx-auto space-y-6 p-4 sm:p-8 lg:space-y-16">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,400px)_1fr_280px]">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)_250px] lg:gap-6 xl:grid-cols-[minmax(0,400px)_1fr_280px] xl:gap-8">
           <div className="relative h-full w-full">
             <ProductSlider images={product.images} />
           </div>
@@ -73,9 +73,9 @@ export default async function Page({
               </p>
             </div>
 
-            <div className="space-y-6 py-6">
-              <div className="space-y-2">
-                <p className="font-inter text-base font-semibold text-[#6C7275]">
+            <div className="grid grid-cols-2 items-start gap-4 py-6 sm:gap-8">
+              <div className="min-w-0 space-y-2">
+                <p className="whitespace-nowrap font-inter text-base font-semibold text-[#6C7275]">
                   Pack / Size
                 </p>
                 <p className="font-inter text-xl font-normal text-[#141718]">

@@ -246,7 +246,7 @@ export default function NavMobile({
             Call {COMPANY_PHONE}
           </Link>
 
-          <Link href="/sign-in" onClick={closeMenu}>
+          <Link href="/sign-in" onClick={closeMenu} className="hidden">
             <Button width="full" fontSize="lg" className="py-2.5">
               Sign In
             </Button>

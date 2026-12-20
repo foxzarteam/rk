@@ -137,6 +137,20 @@
   }
 }
 
+.category-slider:not([data-keen-slider-disabled]) .keen-slider__slide {
+  width: calc((100% - 24px) / 4);
+  min-width: calc((100% - 24px) / 4);
+  max-width: calc((100% - 24px) / 4);
+}
+
+@media (min-width: 640px) {
+  .category-slider:not([data-keen-slider-disabled]) .keen-slider__slide {
+    width: calc((100% - 48px) / 4);
+    min-width: calc((100% - 48px) / 4);
+    max-width: calc((100% - 48px) / 4);
+  }
+}
+
 @media (min-width: 1280px) {
   .catalog-arrivals-slider:not([data-keen-slider-disabled]) .keen-slider__slide {
     width: calc((100% - 64px) / 5);

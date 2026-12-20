@@ -1,7 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import { Check, MessageSquareText } from "lucide-react";
+import { Check, MessageSquareText, Minus, Plus } from "lucide-react";
 
 import Input from "@/form/input";
 import Button from "@/ui/button";
@@ -34,10 +34,17 @@ export default function EnquiryButton({
 }: EnquiryButtonProps) {
   const [formOpen, setFormOpen] = useState(false);
   const [successOpen, setSuccessOpen] = useState(false);
+  const [quantity, setQuantity] = useState(Math.max(1, defaultQuantity));
+
+  const handleFormOpenChange = (open: boolean) => {
+    if (open) setQuantity(Math.max(1, defaultQuantity));
+    setFormOpen(open);
+  };
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     event.currentTarget.reset();
+    setQuantity(Math.max(1, defaultQuantity));
     setFormOpen(false);
     setSuccessOpen(true);
   };
@@ -52,7 +59,7 @@ export default function EnquiryButton({
     <>
       <button
         type="button"
-        onClick={() => setFormOpen(true)}
+        onClick={() => handleFormOpenChange(true)}
         className={cn(
           "block w-full rounded-lg bg-[#0B3D91] px-6 py-2.5 text-center font-inter text-lg font-medium text-white hover:bg-[#082F73]",
           className,
@@ -62,8 +69,8 @@ export default function EnquiryButton({
         Send Enquiry
       </button>
 
-      <Dialog open={formOpen} onOpenChange={setFormOpen}>
-        <DialogContent className="z-[140] max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-[480px] gap-0 overflow-y-auto rounded-xl border-0 border-t-4 border-t-[#0B3D91] bg-white p-6 shadow-2xl sm:p-8 [&>button]:z-10">
+      <Dialog open={formOpen} onOpenChange={handleFormOpenChange}>
+        <DialogContent className="z-[140] grid-cols-[minmax(0,1fr)] max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-[480px] gap-0 overflow-y-auto overflow-x-hidden rounded-xl border-0 border-t-4 border-t-[#0B3D91] bg-white p-6 shadow-2xl sm:p-8 [&>button]:z-10">
           <DialogTitle className="font-poppins text-2xl font-medium text-[#141718]">
             Send Enquiry
           </DialogTitle>
@@ -121,22 +128,49 @@ export default function EnquiryButton({
             </label>
 
             {showQuantity && (
-              <label className="block space-y-1.5">
-                <span className="font-inter text-sm font-medium text-[#141718]">
+              <div className="space-y-1.5">
+                <label
+                  htmlFor="enquiry-quantity"
+                  className="block font-inter text-sm font-medium text-[#141718]"
+                >
                   Quantity
-                </span>
-                <Input
-                  name="quantity"
-                  type="number"
-                  inputMode="numeric"
-                  min={1}
-                  step={1}
-                  defaultValue={defaultQuantity}
-                  placeholder="Required quantity"
-                  required
-                  className={fieldClassName}
-                />
-              </label>
+                </label>
+                <div className="flex items-stretch gap-2">
+                  <button
+                    type="button"
+                    aria-label="Decrease quantity"
+                    disabled={quantity <= 1}
+                    onClick={() => setQuantity((value) => Math.max(1, value - 1))}
+                    className="flex w-11 shrink-0 items-center justify-center rounded-md bg-[#DC2626] text-white transition-colors hover:bg-[#B91C1C] disabled:cursor-not-allowed disabled:opacity-50"
+                  >
+                    <Minus className="h-5 w-5" strokeWidth={2.5} aria-hidden="true" />
+                  </button>
+                  <Input
+                    id="enquiry-quantity"
+                    name="quantity"
+                    type="number"
+                    inputMode="numeric"
+                    min={1}
+                    step={1}
+                    value={quantity}
+                    onChange={(event) => {
+                      const next = Number.parseInt(event.target.value, 10);
+                      setQuantity(Number.isNaN(next) ? 1 : Math.max(1, next));
+                    }}
+                    placeholder="Required quantity"
+                    required
+                    className="min-w-0 flex-1 text-center text-[#141718] [appearance:textfield] [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+                  />
+                  <button
+                    type="button"
+                    aria-label="Increase quantity"
+                    onClick={() => setQuantity((value) => value + 1)}
+                    className="flex w-11 shrink-0 items-center justify-center rounded-md bg-[#16A34A] text-white transition-colors hover:bg-[#15803D]"
+                  >
+                    <Plus className="h-5 w-5" strokeWidth={2.5} aria-hidden="true" />
+                  </button>
+                </div>
+              </div>
             )}
 
             <label className="block space-y-1.5">

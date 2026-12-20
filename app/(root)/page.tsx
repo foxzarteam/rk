@@ -9,11 +9,10 @@ import SectionLayout from "@/layouts/sectionLayout";
 import Button from "@/ui/button";
 import Heading from "@/ui/head";
 import Text from "@/ui/text";
-import CatalogSlider from "@/ui/slider/catalogSlider";
+import CategorySlider from "@/ui/slider/categorySlider";
 import OfferCountdown from "@/ui/offerCountdown";
 import * as ProductCard from "@/ui/card/productCard";
 import {
-  ArrowRightIcon,
   CallIcon,
   DeliveryIcon,
   LockIcon,
@@ -22,7 +21,6 @@ import {
 
 // data
 import products from "@/data/product.json";
-import { categories } from "@/lib/categories";
 import { COMPANY_ADDRESS, COMPANY_NAME, COMPANY_PHONE } from "@/lib/company";
 
 export default function Home() {
@@ -122,51 +120,6 @@ export default function Home() {
         </div>
       </SectionLayout>
 
-      {/* Shop collection section */}
-      <SectionLayout>
-        <div className="space-y-4 px-4 py-10 sm:space-y-8 sm:px-8 md:space-y-12">
-          <Heading
-            as="h2"
-            intent="base-section"
-            className="text-center md:text-left"
-          >
-            Shop by Category
-          </Heading>
-
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {categories.map((category) => (
-              <Link
-                key={category.slug}
-                href={`/shop?category=${category.slug}`}
-                className="group relative min-h-[220px] overflow-hidden rounded-lg bg-[#F3F5F7]"
-              >
-                <Image
-                  src={category.image}
-                  alt={category.name}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 20vw"
-                  className="object-cover transition-transform duration-300 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 space-y-1 p-4 text-white">
-                  <Heading
-                    as="h3"
-                    intent="collection-card"
-                    className="text-[11px] text-white sm:text-[14px] md:text-[17px]"
-                  >
-                    {category.name}
-                  </Heading>
-                  <span className="flex w-fit items-center gap-1 border-b border-white text-sm">
-                    Shop now{" "}
-                    <ArrowRightIcon stroke="#ffffff" className="h-4 w-4" />
-                  </span>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </SectionLayout>
-
       {/* Welcome section */}
       <div className="relative grid overflow-hidden lg:grid-cols-2">
         <div className="flex w-full items-center bg-[#FFDE21] lg:absolute lg:inset-y-0 lg:left-0 lg:w-1/2 lg:overflow-hidden">
@@ -191,11 +144,13 @@ export default function Home() {
                 Discover quality hardware, premium paints and reliable construction materials at the right prices. Everything you need to build, repair and transform your spaces — all under one roof.
               </Text>
             </div>
-            <Link href="/shop">
-              <Button fontSize="sm" className="py-1.5 md:text-base lg:py-1 lg:text-sm xl:text-base">
-                Shop now
-              </Button>
-            </Link>
+            <div className="pt-4 sm:pt-5">
+              <Link href="/shop" className="inline-block">
+                <Button fontSize="sm" className="py-1.5 md:text-base lg:py-1 lg:text-sm xl:text-base">
+                  Shop now
+                </Button>
+              </Link>
+            </div>
           </div>
         </div>
 
@@ -213,19 +168,18 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Product section */}
+      {/* Shop collection section */}
       <SectionLayout>
-        <div className="space-y-6 p-4 sm:space-y-10 sm:p-8 lg:pb-24">
+        <div className="space-y-4 px-4 py-10 sm:space-y-8 sm:px-8 md:space-y-12">
           <Heading
             as="h2"
             intent="base-section"
             className="text-center md:text-left"
           >
-            New Arrivals
+            Shop by Category
           </Heading>
 
-          {/* catalog product slider */}
-          <CatalogSlider />
+          <CategorySlider />
         </div>
       </SectionLayout>
 

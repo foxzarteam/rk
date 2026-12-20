@@ -101,7 +101,7 @@ const Navbar: React.FC<NavbarProps> = () => {
             >
               <SearchIcon />
             </Link>
-            <Link href="/sign-in" aria-label="Sign in">
+            <Link href="/sign-in" aria-label="Sign in" className="hidden">
               <UserIcon />
             </Link>
             <Link

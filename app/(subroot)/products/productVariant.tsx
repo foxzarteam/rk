@@ -9,8 +9,8 @@ const ProductVariant = ({ variants }: { variants: Product["variants"] }) => {
   const [selectedVariant, setSelectedVariant] = useState(variants[0]);
 
   return (
-    <div className="space-y-2">
-      <p className="font-inter text-base font-semibold text-[#6C7275]">
+    <div className="min-w-0 space-y-2">
+      <p className="whitespace-nowrap font-inter text-base font-semibold text-[#6C7275]">
         Choose option
       </p>
 
@@ -19,13 +19,13 @@ const ProductVariant = ({ variants }: { variants: Product["variants"] }) => {
           {selectedVariant.name}
         </p>
 
-        <div className="flex-no-wrap flex gap-4 overflow-x-auto">
+        <div className="flex-no-wrap flex gap-2 overflow-x-auto sm:gap-4">
           {variants.map((variant) => (
             <div
               key={variant.name}
               onClick={() => setSelectedVariant(variant)}
               className={cn(
-                "h-[70px] w-[70px] flex-none cursor-pointer overflow-hidden border p-1",
+                "aspect-square w-[calc(50%-0.25rem)] max-w-14 min-w-0 shrink cursor-pointer overflow-hidden border p-1 sm:max-w-[70px] sm:w-[calc(50%-0.5rem)]",
                 selectedVariant.image.src === variant.image.src
                   ? "border-[#141718]"
                   : "border-transparent",

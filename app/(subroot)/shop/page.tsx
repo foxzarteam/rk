@@ -170,7 +170,7 @@ export default function Page({
                 alt="Hardware and paints"
                 priority
                 sizes="(max-width: 640px) 170px, (max-width: 1024px) 200px, 230px"
-                className="h-auto w-44 shrink-0 self-end object-contain object-bottom sm:w-52 lg:w-56"
+                className="h-auto w-44 shrink-0 self-center object-contain object-bottom sm:w-52 lg:w-56 lg:self-end"
               />
             </div>
           </div>
