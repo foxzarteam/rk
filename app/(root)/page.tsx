@@ -167,6 +167,52 @@ export default function Home() {
         </div>
       </SectionLayout>
 
+      {/* Welcome section */}
+      <div className="relative grid overflow-hidden lg:grid-cols-2">
+        <div className="flex w-full items-center bg-[#FFDE21] lg:absolute lg:inset-y-0 lg:left-0 lg:w-1/2 lg:overflow-hidden">
+          <div className="w-full max-w-[720px] space-y-6 p-4 sm:p-8 lg:space-y-3 lg:p-5 xl:space-y-4 xl:p-8">
+            <div className="space-y-4 lg:space-y-2">
+              <Text
+                weight={700}
+                transform="uppercase"
+                color="blue"
+                className="lg:text-sm"
+              >
+                Welcome to Radhekrishna
+              </Text>
+              <Heading
+                as="h2"
+                intent="base-section"
+                className="lg:text-[26px] lg:leading-tight xl:text-[34px]"
+              >
+                Your trusted hardware &amp; construction partner
+              </Heading>
+              <Text size="sm">
+                Discover quality hardware, premium paints and reliable construction materials at the right prices. Everything you need to build, repair and transform your spaces — all under one roof.
+              </Text>
+            </div>
+            <Link href="/shop">
+              <Button fontSize="sm" className="py-1.5 md:text-base lg:py-1 lg:text-sm xl:text-base">
+                Shop now
+              </Button>
+            </Link>
+          </div>
+        </div>
+
+        <div
+          className="relative w-full lg:col-start-2"
+          style={{ aspectRatio: "1600 / 852" }}
+        >
+          <Image
+            src="/images/truck.png"
+            alt="Radhekrishna delivery truck loaded with cement, paints, tiles, pipes, and cables"
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover"
+          />
+        </div>
+      </div>
+
       {/* Product section */}
       <SectionLayout>
         <div className="space-y-6 p-4 sm:space-y-10 sm:p-8 lg:pb-24">
