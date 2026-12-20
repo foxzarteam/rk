@@ -259,27 +259,6 @@ export default function Home() {
         </div>
       </SectionLayout>
 
-      {/* Newsfeed section */}
-      <SectionLayout bg="bg-[#0B3D91]">
-        <div className="space-y-10 px-4 py-10 sm:px-8">
-          <div className="space-y-4 text-center">
-            <Text weight={700} transform="uppercase" color="white/800">
-              newsfeed
-            </Text>
-            <Heading as="h2" intent="base-section" className="text-white">
-              From the store
-            </Heading>
-            <Text size="sm" color="white">
-              Construction materials, paints, and hardware for local projects
-            </Text>
-            <Text size="xl" weight={500} family="poppins" color="white/800">
-              {COMPANY_NAME}
-            </Text>
-            <Text size="sm" color="white">{COMPANY_ADDRESS}</Text>
-          </div>
-        </div>
-      </SectionLayout>
-
       {/* Promotion section */}
       <div className="relative grid overflow-hidden lg:grid-cols-2">
         <div className="relative aspect-[16/9] w-full">
@@ -328,6 +307,27 @@ export default function Home() {
           </div>
         </div>
       </div>
+
+      {/* Newsfeed section */}
+      <SectionLayout bg="bg-[#0B3D91]">
+        <div className="space-y-10 px-4 py-10 sm:px-8">
+          <div className="space-y-4 text-center">
+            <Text weight={700} transform="uppercase" color="white/800">
+              newsfeed
+            </Text>
+            <Heading as="h2" intent="base-section" className="text-white">
+              From the store
+            </Heading>
+            <Text size="sm" color="white">
+              Construction materials, paints, and hardware for local projects
+            </Text>
+            <Text size="xl" weight={500} family="poppins" color="white/800">
+              {COMPANY_NAME}
+            </Text>
+            <Text size="sm" color="white">{COMPANY_ADDRESS}</Text>
+          </div>
+        </div>
+      </SectionLayout>
     </>
   );
 }
