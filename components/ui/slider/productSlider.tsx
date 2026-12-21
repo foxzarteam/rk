@@ -76,7 +76,7 @@ const ProductSlider = ({ images }: { images: string[] }) => {
                 sizes="(max-width: 1024px) 100vw, 400px"
                 src={`/images/${image}`}
                 alt="Product image"
-                className="object-cover"
+                className="object-contain"
               />
             </div>
           ))}

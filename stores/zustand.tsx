@@ -35,11 +35,70 @@ export type WishlistProductItem = {
   price: number;
 };
 
-function cartTotal(products: CartProductItem[]) {
+export function cartTotal(products: CartProductItem[]) {
   return products.reduce(
     (sum, product) => sum + product.quantity * product.price,
     0,
   );
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null;
+}
+
+function readImage(value: unknown, name: string) {
+  if (isRecord(value) && typeof value.src === "string" && value.src) {
+    return {
+      src: value.src,
+      alt: typeof value.alt === "string" ? value.alt : name,
+    };
+  }
+  return { src: "", alt: name };
+}
+
+function normalizeCartProducts(value: unknown): CartProductItem[] {
+  if (!Array.isArray(value)) return [];
+  const products = new Map<number, CartProductItem>();
+
+  for (const item of value) {
+    if (!isRecord(item) || typeof item.id !== "number") continue;
+    if (typeof item.name !== "string" || typeof item.price !== "number") continue;
+
+    const quantity = Math.floor(Number(item.quantity));
+    if (!Number.isFinite(quantity) || quantity < 1) continue;
+
+    const existing = products.get(item.id);
+    products.set(item.id, {
+      id: item.id,
+      image: readImage(item.image, item.name),
+      name: item.name,
+      color: typeof item.color === "string" ? item.color : "Standard",
+      price: item.price,
+      quantity: (existing?.quantity ?? 0) + quantity,
+    });
+  }
+
+  return Array.from(products.values());
+}
+
+function normalizeWishlistProducts(value: unknown): WishlistProductItem[] {
+  if (!Array.isArray(value)) return [];
+  const products = new Map<number, WishlistProductItem>();
+
+  for (const item of value) {
+    if (!isRecord(item) || typeof item.id !== "number") continue;
+    if (typeof item.name !== "string" || typeof item.price !== "number") continue;
+    if (products.has(item.id)) continue;
+
+    products.set(item.id, {
+      id: item.id,
+      image: readImage(item.image, item.name),
+      name: item.name,
+      price: item.price,
+    });
+  }
+
+  return Array.from(products.values());
 }
 
 type CartProductsStoreProps = {
@@ -61,15 +120,16 @@ export const useCartProductsStore = create<CartProductsStoreProps>()(
       products: [],
       hydrated: false,
       addProduct: (product, quantity = 1) => {
+        const amount = Math.max(1, Math.floor(quantity) || 1);
         set((state) => {
           const existing = state.products.find((item) => item.id === product.id);
           const products = existing
             ? state.products.map((item) =>
                 item.id === product.id
-                  ? { ...item, quantity: item.quantity + quantity }
+                  ? { ...item, quantity: item.quantity + amount }
                   : item,
               )
-            : [...state.products, { ...product, quantity }];
+            : [...state.products, { ...product, quantity: amount }];
           return { products, total: cartTotal(products) };
         });
       },
@@ -90,7 +150,10 @@ export const useCartProductsStore = create<CartProductsStoreProps>()(
         set((state) => {
           const products = state.products.map((product) =>
             product.id === productId
-              ? { ...product, quantity: Math.max(1, quantity) }
+              ? {
+                  ...product,
+                  quantity: Math.max(1, Math.floor(quantity) || 1),
+                }
               : product,
           );
           return { products, total: cartTotal(products) };
@@ -105,8 +168,14 @@ export const useCartProductsStore = create<CartProductsStoreProps>()(
       name: "rk-cart",
       skipHydration: true,
       partialize: (state) => ({ products: state.products, total: state.total }),
-      onRehydrateStorage: () => (state) => {
-        state?.setHydrated(true);
+      merge: (persisted, current) => {
+        const products = normalizeCartProducts(
+          isRecord(persisted) ? persisted.products : [],
+        );
+        return { ...current, products, total: cartTotal(products) };
+      },
+      onRehydrateStorage: () => () => {
+        useCartProductsStore.setState({ hydrated: true });
       },
     },
   ),
@@ -148,8 +217,14 @@ export const useWishlistStore = create<WishlistStoreProps>()(
       name: "rk-wishlist",
       skipHydration: true,
       partialize: (state) => ({ products: state.products }),
-      onRehydrateStorage: () => (state) => {
-        state?.setHydrated(true);
+      merge: (persisted, current) => ({
+        ...current,
+        products: normalizeWishlistProducts(
+          isRecord(persisted) ? persisted.products : [],
+        ),
+      }),
+      onRehydrateStorage: () => () => {
+        useWishlistStore.setState({ hydrated: true });
       },
     },
   ),

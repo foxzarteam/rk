@@ -4,6 +4,7 @@ import Link from "next/link";
 
 // ui
 import Logo from "@/ui/assets/logo";
+import ProductSearch from "@/ui/productSearch";
 import Button from "@/ui/button";
 import {
   CartIcon,
@@ -12,13 +13,13 @@ import {
   FacebookIcon,
   InstagramIcon,
   NotificationCount,
-  SearchIcon,
   WishlistIcon,
   YoutubeIcon,
 } from "@/ui/assets/svg";
 
 // lib
 import { categories } from "@/lib/categories";
+import { categoryIcons } from "@/ui/navbar/categoryIcons";
 import { COMPANY_PHONE } from "@/lib/company";
 import { cn } from "@/lib/utils";
 import { useCartProductsStore, useWishlistStore } from "@/stores/zustand";
@@ -50,11 +51,6 @@ const linksAfterShop = [
     id: "about",
     path: "/about",
     name: "About",
-  },
-  {
-    id: "blog",
-    path: "/blog",
-    name: "Blog",
   },
   {
     id: "contact-us",
@@ -125,17 +121,7 @@ export default function NavMobile({
             </button>
           </div>
 
-          <div className="flex h-12 items-center gap-2 rounded-md border border-[#6C7275] px-4">
-            <label htmlFor="search" className="cursor-pointer">
-              <SearchIcon />
-            </label>
-            <input
-              id="search"
-              name="search"
-              className="w-full font-inter text-sm font-normal text-[#141718] outline-none placeholder:opacity-70"
-              placeholder="Search"
-            />
-          </div>
+          <ProductSearch onSearch={closeMenu} />
           <ul className="grid grid-cols-1">
             {linksBeforeShop.map((link) => (
               <MobileLink
@@ -177,17 +163,25 @@ export default function NavMobile({
                 hidden={!shopOpen}
                 className="mb-3 ml-3 border-l border-[#E8ECEF] pl-4"
               >
-                {shopCategories.map((category) => (
-                  <li key={category.id}>
-                    <Link
-                      href={category.path}
-                      onClick={closeMenu}
-                      className="block py-2.5 font-inter text-sm text-[#141718] hover:text-[#0B3D91]"
-                    >
-                      {category.name}
-                    </Link>
-                  </li>
-                ))}
+                {shopCategories.map((category) => {
+                  const Icon = categoryIcons[category.id];
+                  return (
+                    <li key={category.id}>
+                      <Link
+                        href={category.path}
+                        onClick={closeMenu}
+                        className="flex items-center gap-2.5 py-2.5 font-inter text-sm text-[#141718] hover:text-[#0B3D91]"
+                      >
+                        {Icon && (
+                          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-[#FFDE21] text-[#0B3D91]">
+                            <Icon className="h-4 w-4" aria-hidden="true" />
+                          </span>
+                        )}
+                        {category.name}
+                      </Link>
+                    </li>
+                  );
+                })}
               </ul>
             </li>
 

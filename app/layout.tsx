@@ -3,12 +3,9 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Poppins } from "next/font/google";
 
 // lib
-import { Suspense } from "react";
-
 import { COMPANY_NAME, COMPANY_PHONE } from "@/lib/company";
 import { cn } from "@/lib/utils";
 import ScrollToTop from "@/components/scrollToTop";
-import PageLoader from "@/components/pageLoader";
 
 // css
 import "./globals.css";
@@ -43,13 +40,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={cn(inter.variable, poppins.variable)}>
-      <head>
-        <link rel="preload" href="/images/load.gif" as="image" />
-      </head>
       <body>
-        <Suspense fallback={null}>
-          <PageLoader />
-        </Suspense>
         <ScrollToTop />
         {children}
       </body>

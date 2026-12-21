@@ -8,6 +8,8 @@ import { NavLinkProps } from "@/ui/navbar/definition";
 
 // lib
 import { cn } from "@/lib/utils";
+import { categories } from "@/lib/categories";
+import { categoryIcons } from "@/ui/navbar/categoryIcons";
 
 const links: NavLinkProps[] = [
   {
@@ -24,32 +26,14 @@ const links: NavLinkProps[] = [
         id: "all-categories",
         path: "/shop",
         name: "All Categories",
+        icon: categoryIcons["all-categories"],
       },
-      {
-        id: "cement",
-        path: "/shop?category=cement",
-        name: "Cement",
-      },
-      {
-        id: "steel",
-        path: "/shop?category=steel",
-        name: "Steel & Metal",
-      },
-      {
-        id: "paints",
-        path: "/shop?category=paints",
-        name: "Paints & Finishes",
-      },
-      {
-        id: "electrical",
-        path: "/shop?category=electrical",
-        name: "Electrical & Lighting",
-      },
-      {
-        id: "tiles",
-        path: "/shop?category=tiles",
-        name: "Tiles",
-      },
+      ...categories.map((category) => ({
+        id: category.id,
+        path: `/shop?category=${category.slug}`,
+        name: category.name,
+        icon: categoryIcons[category.id],
+      })),
     ],
   },
   {

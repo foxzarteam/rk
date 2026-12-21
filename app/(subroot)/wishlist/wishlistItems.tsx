@@ -9,8 +9,9 @@ import { useMounted } from "@/hooks/useMounted";
 export default function WishlistItems() {
   const mounted = useMounted();
   const products = useWishlistStore((state) => state.products);
+  const hydrated = useWishlistStore((state) => state.hydrated);
 
-  if (!mounted) {
+  if (!mounted || !hydrated) {
     return null;
   }
 

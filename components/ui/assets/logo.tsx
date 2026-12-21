@@ -28,10 +28,10 @@ export default function Logo({
       className={cn("inline-flex min-w-0 shrink-0 items-center", className)}
     >
       <Image
-        src="/images/logo.png"
+        src="/images/logo.webp"
         alt={COMPANY_NAME}
-        width={480}
-        height={136}
+        width={960}
+        height={240}
         sizes="(max-width: 640px) 150px, 190px"
         priority={priority}
         className={cn("max-w-full object-contain", sizes[variant])}

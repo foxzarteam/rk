@@ -104,6 +104,114 @@
   }
 }
 
+@property --category-border-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.category-animated-border {
+  padding: 2px;
+  background: conic-gradient(
+    from var(--category-border-angle),
+    #0b3d91,
+    #ffde21,
+    #0866ff,
+    #ffde21,
+    #0b3d91
+  );
+  animation: category-border-spin 3.5s linear infinite;
+  box-shadow: 0 4px 14px rgba(11, 61, 145, 0.12);
+  transition: box-shadow 200ms ease, transform 200ms ease;
+}
+
+.category-animated-border:hover {
+  box-shadow: 0 8px 22px rgba(11, 61, 145, 0.22);
+  transform: translateY(-3px);
+}
+
+@keyframes category-border-spin {
+  to {
+    --category-border-angle: 360deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-animated-border {
+    animation: none;
+  }
+
+  .category-animated-border:hover {
+    transform: none;
+  }
+}
+
+.feature-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #ffffff;
+  transition:
+    color 350ms ease,
+    border-color 350ms ease,
+    transform 350ms ease,
+    box-shadow 350ms ease;
+}
+
+.feature-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #ffde21;
+  transform: translateY(101%);
+  transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.feature-card-icon {
+  transition: transform 350ms ease;
+}
+
+.feature-card-icon path,
+.feature-card-icon rect,
+.feature-card-icon circle {
+  stroke: currentColor;
+  transition: stroke 350ms ease;
+}
+
+@media (hover: hover) {
+  .feature-card:hover {
+    color: #141718;
+    border-top-color: #141718;
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(11, 61, 145, 0.22);
+  }
+
+  .feature-card:hover::before {
+    transform: translateY(0);
+  }
+
+  .feature-card:hover .feature-card-icon {
+    transform: scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-card,
+  .feature-card::before,
+  .feature-card-icon,
+  .feature-card-icon path,
+  .feature-card-icon rect,
+  .feature-card-icon circle {
+    transition: none;
+  }
+
+  .feature-card:hover,
+  .feature-card:hover .feature-card-icon {
+    transform: none;
+  }
+}
+
 @keyframes page-enter {
   from {
     opacity: 0;
@@ -148,6 +256,20 @@
     width: calc((100% - 48px) / 4);
     min-width: calc((100% - 48px) / 4);
     max-width: calc((100% - 48px) / 4);
+  }
+}
+
+body.has-cart-bar {
+  padding-bottom: 48px;
+}
+
+body.has-cart-bar .whatsapp-button {
+  bottom: 68px;
+}
+
+@media (min-width: 640px) {
+  body.has-cart-bar .whatsapp-button {
+    bottom: 72px;
   }
 }
 

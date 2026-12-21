@@ -9,8 +9,6 @@ import SectionLayout from "@/layouts/sectionLayout";
 // ui
 import Text from "@/ui/text";
 import Heading from "@/ui/head";
-import { DropdownIcon } from "@/ui/assets/svg";
-
 // ui
 import {
   Select,
@@ -97,85 +95,40 @@ const sorts = [
 export default function Page({
   searchParams,
 }: {
-  searchParams: { category?: string };
+  searchParams: { category?: string; q?: string };
 }) {
+  const query = (searchParams.q ?? "").trim();
   const activeCategory = categories.find(
     (category) => category.slug === searchParams.category,
   );
 
   return (
     <>
-      <section className="relative w-full overflow-hidden border-b-4 border-[#0B3D91]">
-        {activeCategory ? (
-          <div className="relative flex min-h-[220px] w-full flex-col items-center justify-center gap-4 px-4 py-10 text-center sm:h-[320px] sm:py-0">
+      {searchParams.category ? (
+        <h1 className="sr-only">
+          {activeCategory ? activeCategory.name : "Shop Hardware"}
+        </h1>
+      ) : (
+        <section className="relative w-full overflow-hidden border-b-4 border-[#0B3D91]">
+          <div className="relative h-[154px] w-full bg-white sm:h-[224px]">
             <Image
-              src={activeCategory.image}
-              alt={activeCategory.name}
+              src="/images/promo.webp"
+              alt=""
               fill
               priority
               sizes="100vw"
-              className="object-cover"
+              aria-hidden="true"
+              className="scale-110 object-cover blur-md"
             />
             <div className="absolute inset-0 bg-black/50" />
-            <div className="relative z-10 flex items-center gap-4">
-              <Text
-                size="sm"
-                color="white"
-                weight={500}
-                className="flex items-center gap-1 text-white"
-              >
-                Home{" "}
-                <DropdownIcon stroke="#ffffff" className="h-3 w-3 -rotate-90" />
-              </Text>
-              <Text size="sm" weight={500} className="text-white">
-                Shop
-              </Text>
-            </div>
-            <Heading as="h1" intent="shop-page" className="relative z-10 text-white">
-              {activeCategory.name}
-            </Heading>
-            <Text className="relative z-10 max-w-[640px] text-white lg:text-lg">
-              {activeCategory.blurb}
-            </Text>
-          </div>
-        ) : (
-          <div className="relative w-full bg-[#FFDE21]">
-            <div className="mx-auto flex w-full max-w-[1440px] flex-col items-center gap-3 px-4 pt-5 sm:px-8 lg:flex-row lg:items-stretch lg:justify-between lg:gap-6 lg:pt-5">
-              <div className="flex w-full flex-col items-center gap-2 pb-5 text-center lg:items-start lg:justify-center lg:text-left">
-                <div className="flex items-center gap-4">
-                  <Text
-                    size="sm"
-                    weight={500}
-                    className="flex items-center gap-1 text-[#141718]"
-                  >
-                    Home{" "}
-                    <DropdownIcon stroke="#141718" className="h-3 w-3 -rotate-90" />
-                  </Text>
-                  <Text size="sm" weight={500} className="text-[#141718]">
-                    Shop
-                  </Text>
-                </div>
-                <Heading as="h1" intent="shop-page">
-                  Shop Hardware
-                </Heading>
-                <Text className="max-w-[640px] lg:text-lg">
-                  Cement, steel, paints, electricals, and tiles for construction
-                  work.
-                </Text>
-              </div>
-              <Image
-                src="/images/hero.jpg"
-                width={1114}
-                height={1412}
-                alt="Hardware and paints"
-                priority
-                sizes="(max-width: 640px) 170px, (max-width: 1024px) 200px, 230px"
-                className="h-auto w-44 shrink-0 self-center object-contain object-bottom sm:w-52 lg:w-56 lg:self-end"
-              />
+            <div className="relative z-10 flex h-full flex-col items-center justify-center px-4 text-center">
+              <Heading as="h1" intent="shop-page" className="text-white">
+                Shop Hardware
+              </Heading>
             </div>
           </div>
-        )}
-      </section>
+        </section>
+      )}
 
       <SectionLayout>
         <div className="px-4 sm:px-8">
@@ -290,7 +243,12 @@ export default function Page({
           </div>
         </div>
 
-        <CatalogProduct category={searchParams.category} />
+        {query && (
+          <p className="font-inter text-base text-[#141718]">
+            Search results for <span className="font-semibold">“{query}”</span>
+          </p>
+        )}
+        <CatalogProduct category={searchParams.category} query={query} />
         </div>
       </SectionLayout>
     </>

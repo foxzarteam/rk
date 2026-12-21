@@ -1,0 +1,32 @@
+import {
+  Blocks,
+  Droplets,
+  Grid2X2,
+  Hammer,
+  Layers,
+  LayoutGrid,
+  Lightbulb,
+  Cable,
+  PaintBucket,
+  Paintbrush,
+  Pipette,
+  Utensils,
+  Wrench,
+  type LucideIcon,
+} from "lucide-react";
+
+export const categoryIcons: Record<string, LucideIcon> = {
+  "all-categories": LayoutGrid,
+  "cement-construction": Blocks,
+  "plywood-boards": Layers,
+  "tile-stone-solutions": Grid2X2,
+  "paints-wall-finishes": Paintbrush,
+  "waterproofing-solutions": Droplets,
+  "plumbing-water-tanks": Pipette,
+  "electrical-supplies": Cable,
+  "led-lighting": Lightbulb,
+  "fevicol-adhesives": PaintBucket,
+  "power-hand-tools": Hammer,
+  "general-hardware": Wrench,
+  "kitchen-accessories": Utensils,
+};

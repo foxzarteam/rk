@@ -1,123 +1,33 @@
-"use client";
-
-import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight } from "lucide-react";
-import { useKeenSlider } from "keen-slider/react";
 
-import Heading from "@/ui/head";
-import { ArrowRightIcon } from "@/ui/assets/svg";
 import { categories } from "@/lib/categories";
 
-import "keen-slider/keen-slider.min.css";
-
-// Repeat the categories so the looping slider has enough slides to show four at a time.
-const slides = [...categories, ...categories];
-
 export default function CategorySlider() {
-  const [loaded, setLoaded] = useState(false);
-  const [paused, setPaused] = useState(false);
-  const [slideRef, instanceRef] = useKeenSlider<HTMLDivElement>({
-    initial: 0,
-    loop: true,
-    defaultAnimation: {
-      duration: 1200,
-    },
-    created() {
-      setLoaded(true);
-    },
-    slides: {
-      spacing: 8,
-      perView: 1,
-    },
-    mode: "snap",
-    breakpoints: {
-      "(min-width: 640px)": {
-        slides: {
-          spacing: 16,
-          perView: 4,
-        },
-      },
-    },
-    renderMode: "performance",
-  });
-
-  useEffect(() => {
-    const slider = instanceRef.current;
-    if (!loaded || !slider || paused) return;
-
-    const intervalId = window.setInterval(() => {
-      slider.next();
-    }, 2800);
-
-    return () => window.clearInterval(intervalId);
-  }, [loaded, paused, instanceRef]);
-
   return (
-    <div
-      className="relative w-full overflow-hidden"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-    >
-      {loaded && instanceRef.current && (
-        <>
-          <button
-            type="button"
-            onClick={() => instanceRef.current?.prev()}
-            className="absolute left-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow sm:h-10 sm:w-10"
-            aria-label="Previous categories"
-          >
-            <ChevronLeft className="h-5 w-5 sm:h-6 sm:w-6" />
-          </button>
-          <button
-            type="button"
-            onClick={() => instanceRef.current?.next()}
-            className="absolute right-2 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow sm:h-10 sm:w-10"
-            aria-label="Next categories"
-          >
-            <ChevronRight className="h-5 w-5 sm:h-6 sm:w-6" />
-          </button>
-        </>
-      )}
-
-      <div ref={slideRef} className="keen-slider category-slider">
-        {slides.map((category, index) => (
-          <div
-            key={`${category.slug}-${index}`}
-            className="keen-slider__slide"
-            aria-hidden={index >= categories.length ? true : undefined}
-          >
-            <Link
-              href={`/shop?category=${category.slug}`}
-              tabIndex={index >= categories.length ? -1 : undefined}
-              className="group relative block min-h-[220px] overflow-hidden rounded-lg bg-[#F3F5F7]"
-            >
+    <div className="grid grid-cols-3 items-start gap-x-2 gap-y-4 sm:grid-cols-5 sm:gap-x-4 sm:gap-y-6 lg:gap-x-6">
+      {categories.map((category) => (
+        <Link
+          key={category.slug}
+          href={`/shop?category=${category.slug}`}
+          className="group flex min-w-0 flex-col items-center gap-2"
+        >
+          <div className="category-animated-border aspect-square w-full rounded-xl">
+            <div className="relative h-full w-full overflow-hidden rounded-[10px] bg-white">
               <Image
                 src={category.image}
                 alt={category.name}
                 fill
-                sizes="(max-width: 640px) 100vw, 25vw"
-                className="object-cover transition-transform duration-300 group-hover:scale-105"
+                sizes="(max-width: 639px) 33vw, 20vw"
+                className="scale-[0.8] object-contain transition-transform duration-300 group-hover:scale-[0.85]"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-              <div className="absolute inset-x-0 bottom-0 space-y-1 p-4 text-white">
-                <Heading
-                  as="h3"
-                  intent="collection-card"
-                  className="text-[11px] leading-tight text-white sm:text-[14px] md:text-[17px]"
-                >
-                  {category.name}
-                </Heading>
-                <span className="flex w-fit items-center gap-1 whitespace-nowrap border-b border-white text-sm">
-                  Shop now{" "}
-                  <ArrowRightIcon stroke="#ffffff" className="h-4 w-4" />
-                </span>
-              </div>
-            </Link>
+            </div>
           </div>
-        ))}
-      </div>
+          <span className="text-center font-poppins text-[10px] font-medium leading-tight text-[#141718] sm:text-sm md:text-base">
+            {category.name}
+          </span>
+        </Link>
+      ))}
     </div>
   );
 }

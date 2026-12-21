@@ -1,371 +1,65 @@
 [
   {
     "id": "1",
-    "name": "OPC Cement 50kg Bag",
+    "name": "Ultratech PPC Cement, 50 Kg Bag",
     "categories": [
-      "Cement"
+      "Cement & Construction"
     ],
-    "description": "High-strength OPC cement for foundations, slabs, and general construction work.",
-    "price": 380,
+    "description": "UltraTech Portland Pozzolana Cement in a 50 kg bag for plaster, brickwork, and general construction.",
+    "price": 410,
     "rating": 5,
     "variants": [
       {
         "name": "50 kg",
         "image": {
-          "src": "cement-1.jpg",
-          "alt": "OPC Cement 50kg Bag 50 kg"
-        }
-      },
-      {
-        "name": "Bulk order",
-        "image": {
-          "src": "cement-2.jpg",
-          "alt": "OPC Cement 50kg Bag Bulk order"
+          "src": "product/p1.webp",
+          "alt": "Ultratech PPC Cement, 50 Kg Bag"
         }
       }
     ],
     "images": [
-      "cement-1.jpg",
-      "cement-2.jpg"
+      "product/p1.webp",
+      "product/p2.webp"
     ],
     "tabs": {
       "additionalInfo": {
         "details": [
-          "High-strength OPC cement for foundations, slabs, and general construction work.",
-          "OPC Cement 50kg Bag is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
+          "UltraTech PPC is a Portland Pozzolana Cement made with fly ash, suitable for plaster, masonry, and general construction.",
+          "Each bag contains 50 kg of cement.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for current stock, bulk quantity rates, and delivery support."
         ],
         "specifications": [
           {
             "label": "Product details",
             "items": [
               {
-                "label": "Grade",
-                "value": "OPC 53"
-              },
-              {
-                "label": "Pack size",
-                "value": "50 kg"
-              },
-              {
-                "label": "Use",
-                "value": "RCC, plaster, masonry"
-              }
-            ]
-          },
-          {
-            "label": "Supply",
-            "items": [
-              {
-                "label": "Category",
-                "value": "Cement"
-              },
-              {
-                "label": "Pack",
-                "value": "50 kg bag"
-              },
-              {
-                "label": "Availability",
-                "value": "In stock"
-              }
-            ]
-          }
-        ]
-      },
-      "reviews": [
-        {
-          "id": 1,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Ramesh Kumar"
-          },
-          "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
-        },
-        {
-          "id": 2,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Sita Devi"
-          },
-          "rating": 4,
-          "comment": "Product matched the requirement. Staff helped with quantity."
-        }
-      ]
-    }
-  },
-  {
-    "id": "2",
-    "name": "PPC Portland Cement 50kg",
-    "categories": [
-      "Cement"
-    ],
-    "description": "Portland pozzolana cement for plaster, brickwork, and durable finishing.",
-    "price": 365,
-    "rating": 5,
-    "variants": [
-      {
-        "name": "50 kg",
-        "image": {
-          "src": "cement-2.jpg",
-          "alt": "PPC Portland Cement 50kg 50 kg"
-        }
-      },
-      {
-        "name": "Bulk order",
-        "image": {
-          "src": "cement-1.jpg",
-          "alt": "PPC Portland Cement 50kg Bulk order"
-        }
-      }
-    ],
-    "images": [
-      "cement-2.jpg",
-      "cement-1.jpg"
-    ],
-    "tabs": {
-      "additionalInfo": {
-        "details": [
-          "Portland pozzolana cement for plaster, brickwork, and durable finishing.",
-          "PPC Portland Cement 50kg is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
-        ],
-        "specifications": [
-          {
-            "label": "Product details",
-            "items": [
-              {
-                "label": "Grade",
-                "value": "PPC"
-              },
-              {
-                "label": "Pack size",
-                "value": "50 kg"
-              },
-              {
-                "label": "Use",
-                "value": "Plaster and masonry"
-              }
-            ]
-          },
-          {
-            "label": "Supply",
-            "items": [
-              {
-                "label": "Category",
-                "value": "Cement"
-              },
-              {
-                "label": "Pack",
-                "value": "50 kg bag"
-              },
-              {
-                "label": "Availability",
-                "value": "In stock"
-              }
-            ]
-          }
-        ]
-      },
-      "reviews": [
-        {
-          "id": 1,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Ramesh Kumar"
-          },
-          "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
-        },
-        {
-          "id": 2,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Sita Devi"
-          },
-          "rating": 4,
-          "comment": "Product matched the requirement. Staff helped with quantity."
-        }
-      ]
-    }
-  },
-  {
-    "id": "3",
-    "name": "TMT Steel Bar 12mm",
-    "categories": [
-      "Steel & Metal"
-    ],
-    "description": "Fe 500 TMT bars for columns, beams, and reinforced concrete structures.",
-    "price": 68,
-    "rating": 5,
-    "variants": [
-      {
-        "name": "12 mm",
-        "image": {
-          "src": "steel-1.jpg",
-          "alt": "TMT Steel Bar 12mm 12 mm"
-        }
-      },
-      {
-        "name": "16 mm",
-        "image": {
-          "src": "steel-2.jpg",
-          "alt": "TMT Steel Bar 12mm 16 mm"
-        }
-      }
-    ],
-    "images": [
-      "steel-1.jpg",
-      "steel-2.jpg"
-    ],
-    "tabs": {
-      "additionalInfo": {
-        "details": [
-          "Fe 500 TMT bars for columns, beams, and reinforced concrete structures.",
-          "TMT Steel Bar 12mm is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
-        ],
-        "specifications": [
-          {
-            "label": "Product details",
-            "items": [
-              {
-                "label": "Diameter",
-                "value": "12 mm"
-              },
-              {
-                "label": "Grade",
-                "value": "Fe 500"
-              },
-              {
-                "label": "Use",
-                "value": "RCC construction"
-              }
-            ]
-          },
-          {
-            "label": "Supply",
-            "items": [
-              {
-                "label": "Category",
-                "value": "Steel & Metal"
-              },
-              {
-                "label": "Pack",
-                "value": "Per kg"
-              },
-              {
-                "label": "Availability",
-                "value": "In stock"
-              }
-            ]
-          }
-        ]
-      },
-      "reviews": [
-        {
-          "id": 1,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Ramesh Kumar"
-          },
-          "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
-        },
-        {
-          "id": 2,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Sita Devi"
-          },
-          "rating": 4,
-          "comment": "Product matched the requirement. Staff helped with quantity."
-        }
-      ]
-    }
-  },
-  {
-    "id": "4",
-    "name": "GI Binding Wire 20kg",
-    "categories": [
-      "Steel & Metal"
-    ],
-    "description": "Galvanised binding wire for tying TMT bars and site reinforcement work.",
-    "price": 1450,
-    "rating": 4,
-    "variants": [
-      {
-        "name": "20 kg",
-        "image": {
-          "src": "steel-2.jpg",
-          "alt": "GI Binding Wire 20kg 20 kg"
-        }
-      },
-      {
-        "name": "10 kg",
-        "image": {
-          "src": "steel-1.jpg",
-          "alt": "GI Binding Wire 20kg 10 kg"
-        }
-      }
-    ],
-    "images": [
-      "steel-2.jpg",
-      "steel-1.jpg"
-    ],
-    "tabs": {
-      "additionalInfo": {
-        "details": [
-          "Galvanised binding wire for tying TMT bars and site reinforcement work.",
-          "GI Binding Wire 20kg is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
-        ],
-        "specifications": [
-          {
-            "label": "Product details",
-            "items": [
-              {
-                "label": "Weight",
-                "value": "20 kg"
+                "label": "Brand",
+                "value": "UltraTech"
               },
               {
                 "label": "Type",
-                "value": "GI binding wire"
+                "value": "Portland Pozzolana Cement (PPC)"
+              },
+              {
+                "label": "Pack size",
+                "value": "50 kg bag"
               },
               {
                 "label": "Use",
-                "value": "Rebar tying"
+                "value": "Plaster, brickwork, masonry, and general construction"
               }
             ]
           },
           {
-            "label": "Supply",
+            "label": "Price and supply",
             "items": [
               {
                 "label": "Category",
-                "value": "Steel & Metal"
+                "value": "Cement & Construction"
               },
               {
-                "label": "Pack",
-                "value": "20 kg coil"
+                "label": "Price",
+                "value": "₹410 per 50 kg bag"
               },
               {
                 "label": "Availability",
@@ -380,423 +74,19 @@
           "id": 1,
           "profile": {
             "image": {
-              "src": "avatar.png",
+              "src": "icon.webp",
               "alt": "avatar"
             },
             "name": "Ramesh Kumar"
           },
           "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
+          "comment": "Good quality cement and fair rate. Useful for our site work."
         },
         {
           "id": 2,
           "profile": {
             "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Sita Devi"
-          },
-          "rating": 4,
-          "comment": "Product matched the requirement. Staff helped with quantity."
-        }
-      ]
-    }
-  },
-  {
-    "id": "5",
-    "name": "Interior Emulsion Paint 20L",
-    "categories": [
-      "Paints & Finishes"
-    ],
-    "description": "Smooth interior emulsion for walls and ceilings with a clean, lasting finish.",
-    "price": 4200,
-    "rating": 5,
-    "variants": [
-      {
-        "name": "White",
-        "image": {
-          "src": "paints-1.jpg",
-          "alt": "Interior Emulsion Paint 20L White"
-        }
-      },
-      {
-        "name": "Tinted",
-        "image": {
-          "src": "paints-2.jpg",
-          "alt": "Interior Emulsion Paint 20L Tinted"
-        }
-      }
-    ],
-    "images": [
-      "paints-1.jpg",
-      "paints-2.jpg"
-    ],
-    "tabs": {
-      "additionalInfo": {
-        "details": [
-          "Smooth interior emulsion for walls and ceilings with a clean, lasting finish.",
-          "Interior Emulsion Paint 20L is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
-        ],
-        "specifications": [
-          {
-            "label": "Product details",
-            "items": [
-              {
-                "label": "Volume",
-                "value": "20 L"
-              },
-              {
-                "label": "Finish",
-                "value": "Matt emulsion"
-              },
-              {
-                "label": "Use",
-                "value": "Interior walls"
-              }
-            ]
-          },
-          {
-            "label": "Supply",
-            "items": [
-              {
-                "label": "Category",
-                "value": "Paints & Finishes"
-              },
-              {
-                "label": "Pack",
-                "value": "20 litre bucket"
-              },
-              {
-                "label": "Availability",
-                "value": "In stock"
-              }
-            ]
-          }
-        ]
-      },
-      "reviews": [
-        {
-          "id": 1,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Ramesh Kumar"
-          },
-          "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
-        },
-        {
-          "id": 2,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Sita Devi"
-          },
-          "rating": 4,
-          "comment": "Product matched the requirement. Staff helped with quantity."
-        }
-      ]
-    }
-  },
-  {
-    "id": "6",
-    "name": "Exterior Weatherproof Paint 10L",
-    "categories": [
-      "Paints & Finishes"
-    ],
-    "description": "Weatherproof exterior paint that protects walls from sun, rain, and dust.",
-    "price": 2850,
-    "rating": 5,
-    "variants": [
-      {
-        "name": "White",
-        "image": {
-          "src": "paints-2.jpg",
-          "alt": "Exterior Weatherproof Paint 10L White"
-        }
-      },
-      {
-        "name": "Tinted",
-        "image": {
-          "src": "paints-1.jpg",
-          "alt": "Exterior Weatherproof Paint 10L Tinted"
-        }
-      }
-    ],
-    "images": [
-      "paints-2.jpg",
-      "paints-1.jpg"
-    ],
-    "tabs": {
-      "additionalInfo": {
-        "details": [
-          "Weatherproof exterior paint that protects walls from sun, rain, and dust.",
-          "Exterior Weatherproof Paint 10L is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
-        ],
-        "specifications": [
-          {
-            "label": "Product details",
-            "items": [
-              {
-                "label": "Volume",
-                "value": "10 L"
-              },
-              {
-                "label": "Finish",
-                "value": "Exterior"
-              },
-              {
-                "label": "Use",
-                "value": "Outer walls"
-              }
-            ]
-          },
-          {
-            "label": "Supply",
-            "items": [
-              {
-                "label": "Category",
-                "value": "Paints & Finishes"
-              },
-              {
-                "label": "Pack",
-                "value": "10 litre bucket"
-              },
-              {
-                "label": "Availability",
-                "value": "In stock"
-              }
-            ]
-          }
-        ]
-      },
-      "reviews": [
-        {
-          "id": 1,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Ramesh Kumar"
-          },
-          "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
-        },
-        {
-          "id": 2,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Sita Devi"
-          },
-          "rating": 4,
-          "comment": "Product matched the requirement. Staff helped with quantity."
-        }
-      ]
-    }
-  },
-  {
-    "id": "7",
-    "name": "LED Bulb 9W Pack of 4",
-    "categories": [
-      "Electrical & Lighting"
-    ],
-    "description": "Energy-saving 9W LED bulbs for homes, shops, and site lighting.",
-    "price": 399,
-    "rating": 5,
-    "variants": [
-      {
-        "name": "Cool white",
-        "image": {
-          "src": "electrical-1.jpg",
-          "alt": "LED Bulb 9W Pack of 4 Cool white"
-        }
-      },
-      {
-        "name": "Warm white",
-        "image": {
-          "src": "electrical-2.jpg",
-          "alt": "LED Bulb 9W Pack of 4 Warm white"
-        }
-      }
-    ],
-    "images": [
-      "electrical-1.jpg",
-      "electrical-2.jpg"
-    ],
-    "tabs": {
-      "additionalInfo": {
-        "details": [
-          "Energy-saving 9W LED bulbs for homes, shops, and site lighting.",
-          "LED Bulb 9W Pack of 4 is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
-        ],
-        "specifications": [
-          {
-            "label": "Product details",
-            "items": [
-              {
-                "label": "Wattage",
-                "value": "9 W"
-              },
-              {
-                "label": "Pack",
-                "value": "4 bulbs"
-              },
-              {
-                "label": "Base",
-                "value": "B22"
-              }
-            ]
-          },
-          {
-            "label": "Supply",
-            "items": [
-              {
-                "label": "Category",
-                "value": "Electrical & Lighting"
-              },
-              {
-                "label": "Pack",
-                "value": "Pack of 4"
-              },
-              {
-                "label": "Availability",
-                "value": "In stock"
-              }
-            ]
-          }
-        ]
-      },
-      "reviews": [
-        {
-          "id": 1,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Ramesh Kumar"
-          },
-          "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
-        },
-        {
-          "id": 2,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Sita Devi"
-          },
-          "rating": 4,
-          "comment": "Product matched the requirement. Staff helped with quantity."
-        }
-      ]
-    }
-  },
-  {
-    "id": "8",
-    "name": "Modular Switch Board 8 Module",
-    "categories": [
-      "Electrical & Lighting"
-    ],
-    "description": "Ready modular switch board for lighting, fans, and household electrical points.",
-    "price": 850,
-    "rating": 4,
-    "variants": [
-      {
-        "name": "White",
-        "image": {
-          "src": "electrical-2.jpg",
-          "alt": "Modular Switch Board 8 Module White"
-        }
-      },
-      {
-        "name": "Ivory",
-        "image": {
-          "src": "electrical-1.jpg",
-          "alt": "Modular Switch Board 8 Module Ivory"
-        }
-      }
-    ],
-    "images": [
-      "electrical-2.jpg",
-      "electrical-1.jpg"
-    ],
-    "tabs": {
-      "additionalInfo": {
-        "details": [
-          "Ready modular switch board for lighting, fans, and household electrical points.",
-          "Modular Switch Board 8 Module is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
-        ],
-        "specifications": [
-          {
-            "label": "Product details",
-            "items": [
-              {
-                "label": "Modules",
-                "value": "8"
-              },
-              {
-                "label": "Type",
-                "value": "Modular plate"
-              },
-              {
-                "label": "Use",
-                "value": "Home wiring"
-              }
-            ]
-          },
-          {
-            "label": "Supply",
-            "items": [
-              {
-                "label": "Category",
-                "value": "Electrical & Lighting"
-              },
-              {
-                "label": "Pack",
-                "value": "8 module plate"
-              },
-              {
-                "label": "Availability",
-                "value": "In stock"
-              }
-            ]
-          }
-        ]
-      },
-      "reviews": [
-        {
-          "id": 1,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
-              "alt": "avatar"
-            },
-            "name": "Ramesh Kumar"
-          },
-          "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
-        },
-        {
-          "id": 2,
-          "profile": {
-            "image": {
-              "src": "avatar.png",
+              "src": "icon.webp",
               "alt": "avatar"
             },
             "name": "Sita Devi"
@@ -809,68 +99,69 @@
   },
   {
     "id": "9",
-    "name": "Ceramic Floor Tiles 2x2 ft",
+    "name": "Greenply Ecotec 710 BWP Plywood",
     "categories": [
-      "Tiles"
+      "Plywood & Boards"
     ],
-    "description": "Durable ceramic floor tiles for living rooms, shops, and corridors.",
-    "price": 980,
+    "description": "Greenply Ecotec 710 BWP grade plywood for furniture, interiors, and other woodwork, with a 10 year warranty.",
+    "price": 1790,
     "rating": 5,
     "variants": [
       {
-        "name": "Glossy",
+        "name": "BWP",
         "image": {
-          "src": "tiles-1.jpg",
-          "alt": "Ceramic Floor Tiles 2x2 ft Glossy"
-        }
-      },
-      {
-        "name": "Matt",
-        "image": {
-          "src": "tiles-2.jpg",
-          "alt": "Ceramic Floor Tiles 2x2 ft Matt"
+          "src": "product/p17.webp",
+          "alt": "Greenply Ecotec 710 BWP Plywood"
         }
       }
     ],
     "images": [
-      "tiles-1.jpg",
-      "tiles-2.jpg"
+      "product/p17.webp",
+      "product/p16.webp"
     ],
     "tabs": {
       "additionalInfo": {
         "details": [
-          "Durable ceramic floor tiles for living rooms, shops, and corridors.",
-          "Ceramic Floor Tiles 2x2 ft is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
+          "Greenply Ecotec 710 is a BWP grade plywood for furniture and interior woodwork.",
+          "The plywood comes with a 10 year warranty.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for sheet size, thickness, current stock, and delivery support."
         ],
         "specifications": [
           {
             "label": "Product details",
             "items": [
               {
-                "label": "Size",
-                "value": "2 x 2 ft"
+                "label": "Brand",
+                "value": "Greenply"
               },
               {
-                "label": "Type",
-                "value": "Ceramic floor tile"
+                "label": "Product",
+                "value": "Ecotec 710 BWP Plywood"
+              },
+              {
+                "label": "Grade",
+                "value": "BWP"
+              },
+              {
+                "label": "Warranty",
+                "value": "10 years"
               },
               {
                 "label": "Use",
-                "value": "Indoor flooring"
+                "value": "Furniture, interiors, and woodwork"
               }
             ]
           },
           {
-            "label": "Supply",
+            "label": "Price and supply",
             "items": [
               {
                 "label": "Category",
-                "value": "Tiles"
+                "value": "Plywood & Boards"
               },
               {
-                "label": "Pack",
-                "value": "Per box"
+                "label": "Price",
+                "value": "₹1,790"
               },
               {
                 "label": "Availability",
@@ -885,19 +176,218 @@
           "id": 1,
           "profile": {
             "image": {
-              "src": "avatar.png",
+              "src": "icon.webp",
               "alt": "avatar"
             },
             "name": "Ramesh Kumar"
           },
           "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
+          "comment": "The plywood is strong and the surface finish is good."
         },
         {
           "id": 2,
           "profile": {
             "image": {
-              "src": "avatar.png",
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "2",
+    "name": "Roff T34 Starlike Epoxy Tile Grout",
+    "categories": [
+      "Tile & Stone Solutions"
+    ],
+    "description": "Roff T34 Starlike epoxy tile grout for durable, easy-to-clean joints between floor and wall tiles.",
+    "price": 800,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "Snow White",
+        "image": {
+          "src": "product/p10.webp",
+          "alt": "Roff T34 Starlike Epoxy Tile Grout"
+        }
+      }
+    ],
+    "images": [
+      "product/p10.webp",
+      "product/p11.webp"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Roff T34 Starlike is an epoxy tile grout used to fill joints between tiles and stone.",
+          "The pack includes resin and hardener to be mixed in a 1:1 ratio.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for colour options, current stock, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Brand",
+                "value": "Roff"
+              },
+              {
+                "label": "Product",
+                "value": "T34 Starlike Epoxy Tile Grout"
+              },
+              {
+                "label": "Colour",
+                "value": "Snow White"
+              },
+              {
+                "label": "Mixing ratio",
+                "value": "Resin : Hardener 1:1"
+              },
+              {
+                "label": "Use",
+                "value": "Grouting joints of floor and wall tiles"
+              }
+            ]
+          },
+          {
+            "label": "Price and supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Tile & Stone Solutions"
+              },
+              {
+                "label": "Price",
+                "value": "₹800"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Grout finish looks clean and the joints are strong."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "3",
+    "name": "Asian Paints Apex Ultima Protek",
+    "categories": [
+      "Paints & Wall Finishes"
+    ],
+    "description": "Asian Paints Apex Ultima Protek exterior paint with lamination guard for protection against weather.",
+    "price": 650,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "Standard",
+        "image": {
+          "src": "product/p7.webp",
+          "alt": "Asian Paints Apex Ultima Protek"
+        }
+      }
+    ],
+    "images": [
+      "product/p7.webp"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Asian Paints Apex Ultima Protek is an exterior wall paint with Lamination Guard, powered by graphene.",
+          "It is made for exterior walls and offers waterproofing with basecoat, elastomeric protection, and UV resistance.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for pack sizes, shades, current stock, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Brand",
+                "value": "Asian Paints"
+              },
+              {
+                "label": "Product",
+                "value": "Apex Ultima Protek"
+              },
+              {
+                "label": "Use",
+                "value": "Exterior walls"
+              },
+              {
+                "label": "Features",
+                "value": "Lamination Guard, waterproofing with basecoat, elastomeric armour, UV resistance"
+              }
+            ]
+          },
+          {
+            "label": "Price and supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Paints & Wall Finishes"
+              },
+              {
+                "label": "Price",
+                "value": "₹650"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Exterior finish looks good and the paint coverage is even."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
               "alt": "avatar"
             },
             "name": "Sita Devi"
@@ -910,68 +400,77 @@
   },
   {
     "id": "10",
-    "name": "Wall Tiles 1x1.5 ft",
+    "name": "Dr. Fixit 112 Pidifin 2K Waterproof Coating",
     "categories": [
-      "Tiles"
+      "Waterproofing Solutions"
     ],
-    "description": "Easy-clean wall tiles for kitchens, bathrooms, and utility areas.",
-    "price": 760,
+    "description": "Dr. Fixit 112 Pidifin 2K acrylic cementitious waterproof coating for protection against water ingress.",
+    "price": 460,
     "rating": 5,
     "variants": [
       {
-        "name": "Glossy",
+        "name": "Standard",
         "image": {
-          "src": "tiles-2.jpg",
-          "alt": "Wall Tiles 1x1.5 ft Glossy"
-        }
-      },
-      {
-        "name": "Matt",
-        "image": {
-          "src": "tiles-1.jpg",
-          "alt": "Wall Tiles 1x1.5 ft Matt"
+          "src": "product/p18.webp",
+          "alt": "Dr. Fixit 112 Pidifin 2K Waterproof Coating"
         }
       }
     ],
     "images": [
-      "tiles-2.jpg",
-      "tiles-1.jpg"
+      "product/p18.webp",
+      "product/p19.webp"
     ],
     "tabs": {
       "additionalInfo": {
         "details": [
-          "Easy-clean wall tiles for kitchens, bathrooms, and utility areas.",
-          "Wall Tiles 1x1.5 ft is stocked at Radhekrishna Hardware and Paints for home, shop, and construction site orders.",
-          "Ask in store for current stock, bulk pricing, and delivery support."
+          "Dr. Fixit 112 Pidifin 2K is an acrylic cementitious waterproof coating.",
+          "It offers 80% film elongation, up to 1 mm film thickness, resistance to water ingress, and adhesion to concrete and masonry.",
+          "Available pack sizes shown are 3 kg and 15 kg. Available at Radhekrishna Hardware and Paints. Ask the store for current stock and delivery support."
         ],
         "specifications": [
           {
             "label": "Product details",
             "items": [
               {
-                "label": "Size",
-                "value": "1 x 1.5 ft"
+                "label": "Brand",
+                "value": "Dr. Fixit"
+              },
+              {
+                "label": "Product",
+                "value": "112 Pidifin 2K"
               },
               {
                 "label": "Type",
-                "value": "Ceramic wall tile"
+                "value": "Acrylic cementitious waterproof coating"
               },
               {
-                "label": "Use",
-                "value": "Kitchen and bathroom"
+                "label": "Available pack sizes",
+                "value": "3 kg and 15 kg"
+              },
+              {
+                "label": "Film elongation",
+                "value": "80%"
+              },
+              {
+                "label": "Film thickness",
+                "value": "Up to 1 mm"
+              },
+              {
+                "label": "Features",
+                "value": "Resistance to water ingress and adhesion to concrete and masonry"
               }
             ]
           },
           {
-            "label": "Supply",
+            "label": "Price and supply",
             "items": [
               {
                 "label": "Category",
-                "value": "Tiles"
+                "value": "Waterproofing Solutions"
               },
               {
-                "label": "Pack",
-                "value": "Per box"
+                "label": "Price",
+                "value": "₹460"
               },
               {
                 "label": "Availability",
@@ -986,19 +485,757 @@
           "id": 1,
           "profile": {
             "image": {
-              "src": "avatar.png",
+              "src": "icon.webp",
               "alt": "avatar"
             },
             "name": "Ramesh Kumar"
           },
           "rating": 5,
-          "comment": "Good quality material and fair rate. Useful for our site work."
+          "comment": "The waterproof coating applied well and covered the surface evenly."
         },
         {
           "id": 2,
           "profile": {
             "image": {
-              "src": "avatar.png",
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "7",
+    "name": "Ashirvad 3 Layer Overhead Tank, White",
+    "categories": [
+      "Plumbing & Water Tanks"
+    ],
+    "description": "Ashirvad 3 layer overhead water tank in white, made with food grade material for storing water at homes and buildings.",
+    "price": 8200,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "White",
+        "image": {
+          "src": "product/p14.webp",
+          "alt": "Ashirvad 3 Layer Overhead Tank, White"
+        }
+      }
+    ],
+    "images": [
+      "product/p14.webp",
+      "product/p15.webp"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Ashirvad 3 Layer Overhead Tank is a white water storage tank with three layers: a UV layer, a strength layer, and a food grade layer.",
+          "The tank is made from food grade material and is UV stabilized, leak-proof, extra strong, and resistant to all weather conditions.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for tank capacity, current stock, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Brand",
+                "value": "Ashirvad"
+              },
+              {
+                "label": "Product",
+                "value": "3 Layer Overhead Tank"
+              },
+              {
+                "label": "Colour",
+                "value": "White"
+              },
+              {
+                "label": "Layers",
+                "value": "UV layer, strength layer, and food grade layer"
+              },
+              {
+                "label": "Features",
+                "value": "Food grade material, UV stabilized, leak-proof design, extra strong, all weather resistant"
+              },
+              {
+                "label": "Use",
+                "value": "Overhead water storage for homes and buildings"
+              }
+            ]
+          },
+          {
+            "label": "Price and supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Plumbing & Water Tanks"
+              },
+              {
+                "label": "Price",
+                "value": "₹8,200"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "The water tank is strong and the white finish looks clean."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "4",
+    "name": "Finolex Silver FR Wire",
+    "categories": [
+      "Electrical Supplies"
+    ],
+    "description": "Finolex flame retardant PVC insulated wire for household and building electrical wiring.",
+    "price": 1750,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "1.0 sq. mm",
+        "image": {
+          "src": "product/p3.webp",
+          "alt": "Finolex Silver FR Wire"
+        }
+      }
+    ],
+    "images": [
+      "product/p3.webp",
+      "product/p4.webp"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Finolex Silver FR Wire is a flame retardant PVC insulated wire for electrical wiring.",
+          "The shown pack is 1.0 sq. mm wire with high insulation resistance.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for wire sizes, coil length, current stock, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Brand",
+                "value": "Finolex"
+              },
+              {
+                "label": "Type",
+                "value": "Flame Retardant (FR) PVC insulated wire"
+              },
+              {
+                "label": "Size",
+                "value": "1.0 sq. mm"
+              },
+              {
+                "label": "Use",
+                "value": "Household and building electrical wiring"
+              }
+            ]
+          },
+          {
+            "label": "Price and supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Electrical Supplies"
+              },
+              {
+                "label": "Price",
+                "value": "₹1,750"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Good quality wire and neatly packed coil."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "8",
+    "name": "Wipro Alpha Trimless Black COB LED Spotlight",
+    "categories": [
+      "LED Lighting"
+    ],
+    "description": "Wipro Alpha trimless black COB LED spotlight, 7W, for focused indoor lighting with low glare.",
+    "price": 700,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "7W",
+        "image": {
+          "src": "product/p12.webp",
+          "alt": "Wipro Alpha Trimless Black COB LED Spotlight"
+        }
+      }
+    ],
+    "images": [
+      "product/p12.webp",
+      "product/p13.webp"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Wipro Alpha Trimless Black COB LED Spotlight is a 7W recessed spotlight with a black finish.",
+          "It offers high lumen output, low glare and eye comfort, easy installation, energy efficiency, and long life.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for current stock and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Brand",
+                "value": "Wipro"
+              },
+              {
+                "label": "Series",
+                "value": "Alpha"
+              },
+              {
+                "label": "Product",
+                "value": "Trimless Black COB LED Spotlight"
+              },
+              {
+                "label": "Power",
+                "value": "7W"
+              },
+              {
+                "label": "Colour",
+                "value": "Black"
+              },
+              {
+                "label": "Features",
+                "value": "High lumen output, low glare and eye comfort, easy installation, energy efficient"
+              },
+              {
+                "label": "Use",
+                "value": "Indoor spotlighting"
+              }
+            ]
+          },
+          {
+            "label": "Price and supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "LED Lighting"
+              },
+              {
+                "label": "Price",
+                "value": "₹700"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "The spotlight gives bright light and the black finish looks neat."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "5",
+    "name": "MYK Laticrete 303 Grey Tile Adhesive, 20Kg Bag",
+    "categories": [
+      "Fevicol & Adhesives"
+    ],
+    "description": "MYK Laticrete 303 grey tile adhesive in a 20 kg bag for fixing floor and wall tiles.",
+    "price": 380,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "20 kg",
+        "image": {
+          "src": "product/p5.webp",
+          "alt": "MYK Laticrete 303 Grey Tile Adhesive, 20Kg Bag"
+        }
+      }
+    ],
+    "images": [
+      "product/p5.webp",
+      "product/p6.webp"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "MYK Laticrete 303 is a grey floor and wall tile adhesive.",
+          "Each bag contains 20 kg and is mixed with water before application.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for current stock, bulk pricing, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Brand",
+                "value": "MYK Laticrete"
+              },
+              {
+                "label": "Product",
+                "value": "303 Floor and Wall Tile Adhesive"
+              },
+              {
+                "label": "Colour",
+                "value": "Grey"
+              },
+              {
+                "label": "Pack size",
+                "value": "20 kg bag"
+              },
+              {
+                "label": "Use",
+                "value": "Fixing floor and wall tiles"
+              }
+            ]
+          },
+          {
+            "label": "Price and supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Fevicol & Adhesives"
+              },
+              {
+                "label": "Price",
+                "value": "₹380 per 20 kg bag"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Tile adhesive holds well and was easy to apply."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "11",
+    "name": "Dongcheng Rotary Hammer, 26mm, SDS Plus - DZC05-26B",
+    "categories": [
+      "Power & Hand Tools"
+    ],
+    "description": "Dongcheng DZC05-26B 26mm SDS Plus rotary hammer with drill, hammer drill, and chisel modes.",
+    "price": 4500,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "26mm",
+        "image": {
+          "src": "product/p20.webp",
+          "alt": "Dongcheng Rotary Hammer, 26mm, SDS Plus - DZC05-26B"
+        }
+      }
+    ],
+    "images": [
+      "product/p20.webp",
+      "product/p21.webp"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Dongcheng DZC05-26B is a 26mm rotary hammer with an SDS Plus chuck.",
+          "It has three modes: drill for wood and metal work, hammer drill for concrete and masonry, and chisel for tile and light demolition.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for current stock and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Brand",
+                "value": "Dongcheng"
+              },
+              {
+                "label": "Product",
+                "value": "Rotary Hammer"
+              },
+              {
+                "label": "Model",
+                "value": "DZC05-26B"
+              },
+              {
+                "label": "Size",
+                "value": "26mm"
+              },
+              {
+                "label": "Chuck",
+                "value": "SDS Plus"
+              },
+              {
+                "label": "Modes",
+                "value": "Drill for wood and metal, hammer drill for concrete and masonry, chisel for tile and light demolition"
+              }
+            ]
+          },
+          {
+            "label": "Price and supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Power & Hand Tools"
+              },
+              {
+                "label": "Price",
+                "value": "₹4,500"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "The rotary hammer is powerful and works well on concrete."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "12",
+    "name": "Blue HDPE Drum for Multipurpose Storage 90-100 LTR",
+    "categories": [
+      "General Hardware"
+    ],
+    "description": "Blue HDPE drum with a 90-100 litre capacity for multipurpose storage.",
+    "price": 2149,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "90-100 LTR",
+        "image": {
+          "src": "product/p22.webp",
+          "alt": "Blue HDPE Drum for Multipurpose Storage 90-100 LTR"
+        }
+      }
+    ],
+    "images": [
+      "product/p22.webp",
+      "product/p23.webp"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Blue HDPE drum for multipurpose storage, with a capacity of 90-100 litres.",
+          "The drum has a black lid secured with a metal locking ring and side handles.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for current stock and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Product",
+                "value": "HDPE Drum for Multipurpose Storage"
+              },
+              {
+                "label": "Material",
+                "value": "HDPE"
+              },
+              {
+                "label": "Colour",
+                "value": "Blue"
+              },
+              {
+                "label": "Capacity",
+                "value": "90-100 LTR"
+              },
+              {
+                "label": "Top opening diameter",
+                "value": "395 mm / 15.6 in"
+              },
+              {
+                "label": "Body max diameter",
+                "value": "450 mm / 17.7 in"
+              },
+              {
+                "label": "Height",
+                "value": "700 mm / 27.6 in"
+              },
+              {
+                "label": "Use",
+                "value": "Multipurpose storage"
+              }
+            ]
+          },
+          {
+            "label": "Price and supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "General Hardware"
+              },
+              {
+                "label": "Price",
+                "value": "₹2,149"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "The drum is sturdy and useful for storage."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Sita Devi"
+          },
+          "rating": 4,
+          "comment": "Product matched the requirement. Staff helped with quantity."
+        }
+      ]
+    }
+  },
+  {
+    "id": "6",
+    "name": "Jaquar Florentine Prime Kitchen Sink Cock, Chrome",
+    "categories": [
+      "Kitchen Accessories"
+    ],
+    "description": "Jaquar Florentine Prime kitchen sink cock in chrome finish with a swivel spout for kitchen sinks.",
+    "price": 2000,
+    "rating": 5,
+    "variants": [
+      {
+        "name": "Chrome",
+        "image": {
+          "src": "product/p8.webp",
+          "alt": "Jaquar Florentine Prime Kitchen Sink Cock, Chrome"
+        }
+      }
+    ],
+    "images": [
+      "product/p8.webp",
+      "product/p9.webp"
+    ],
+    "tabs": {
+      "additionalInfo": {
+        "details": [
+          "Jaquar Florentine Prime kitchen sink cock is a chrome-finished tap for kitchen sinks.",
+          "It has a high swivel spout and a side lever for controlling water flow.",
+          "Available at Radhekrishna Hardware and Paints. Ask the store for current stock, fitting support, and delivery support."
+        ],
+        "specifications": [
+          {
+            "label": "Product details",
+            "items": [
+              {
+                "label": "Brand",
+                "value": "Jaquar"
+              },
+              {
+                "label": "Series",
+                "value": "Florentine Prime"
+              },
+              {
+                "label": "Product",
+                "value": "Kitchen Sink Cock"
+              },
+              {
+                "label": "Finish",
+                "value": "Chrome"
+              },
+              {
+                "label": "Use",
+                "value": "Kitchen sink"
+              }
+            ]
+          },
+          {
+            "label": "Price and supply",
+            "items": [
+              {
+                "label": "Category",
+                "value": "Kitchen Accessories"
+              },
+              {
+                "label": "Price",
+                "value": "₹2,000"
+              },
+              {
+                "label": "Availability",
+                "value": "In stock"
+              }
+            ]
+          }
+        ]
+      },
+      "reviews": [
+        {
+          "id": 1,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
+              "alt": "avatar"
+            },
+            "name": "Ramesh Kumar"
+          },
+          "rating": 5,
+          "comment": "Chrome finish looks good and the tap works smoothly."
+        },
+        {
+          "id": 2,
+          "profile": {
+            "image": {
+              "src": "icon.webp",
               "alt": "avatar"
             },
             "name": "Sita Devi"

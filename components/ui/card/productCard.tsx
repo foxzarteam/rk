@@ -4,15 +4,14 @@
 import React from "react";
 import { default as NextImage, ImageProps as NextImageProps } from "next/image";
 import Link from "next/link";
-import { Eye } from "lucide-react";
+import { ShoppingCart } from "lucide-react";
 import { VariantProps, cva } from "class-variance-authority";
 
 // ui
 import ButtonPrimitive, { ButtonProps } from "@/ui/button";
 import Text, { TextProps } from "@/ui/text";
 import { StarIcon, WishlistIcon } from "@/ui/assets/svg";
-import EnquiryButton from "@/ui/enquiryButton";
-
+import QuantityStepper from "@/ui/quantityStepper";
 // lib
 import { cn, formatCurrency, formatRating } from "@/lib/utils";
 
@@ -23,7 +22,7 @@ import {
 } from "@/hooks/productCardContext";
 
 // stores
-import { useWishlistStore } from "@/stores/zustand";
+import { useCartProductsStore, useWishlistStore } from "@/stores/zustand";
 import { useMounted } from "@/hooks/useMounted";
 
 export type ProductDataProps = {
@@ -109,6 +108,25 @@ const Badge: React.FC<BadgeProps> = ({
   );
 };
 
+const SaveRibbon: React.FC<{ className?: string }> = ({ className }) => {
+  return (
+    <div
+      className={cn(
+        "absolute left-2 top-0 z-10 flex w-9 flex-col items-center bg-[#0866FF] pb-2.5 pt-1.5 text-center font-inter text-[10px] font-bold leading-[1.15] text-white sm:left-3 sm:w-11 sm:pb-3 sm:pt-2 sm:text-xs",
+        className,
+      )}
+      style={{
+        clipPath:
+          "polygon(0 0, 100% 0, 100% 100%, 87.5% 90%, 75% 100%, 62.5% 90%, 50% 100%, 37.5% 90%, 25% 100%, 12.5% 90%, 0 100%)",
+      }}
+      aria-label="Save 37%"
+    >
+      <span>Save</span>
+      <span>37%</span>
+    </div>
+  );
+};
+
 type WishlistButtonProps = React.HTMLAttributes<HTMLButtonElement>;
 
 const WishlistButton: React.FC<WishlistButtonProps> = ({
@@ -130,7 +148,7 @@ const WishlistButton: React.FC<WishlistButtonProps> = ({
       aria-label={saved ? `Remove ${product.name} from wishlist` : `Add ${product.name} to wishlist`}
       aria-pressed={saved}
       className={cn(
-        "shadow-[rgba(15, 15, 15, 0.12)] flex h-8 w-8 items-center justify-center rounded-full bg-white shadow-md transition-colors duration-100 ease-out",
+        "shadow-[rgba(15, 15, 15, 0.12)] ml-auto flex h-8 w-8 items-center justify-center rounded-full bg-white shadow-md transition-colors duration-100 ease-out",
         className,
       )}
       onClick={(event) => {
@@ -195,30 +213,50 @@ const WishlistAction: React.FC = () => {
   );
 };
 
-/** Product cards link to the product page. Add to cart is only on the product page. */
-const AddToCart: React.FC<ButtonProps> = ({ className }) => {
+const AddToCart: React.FC<ButtonProps> = ({ className, children }) => {
   const product = useProductCardContext();
+  const addProduct = useCartProductsStore((state) => state.addProduct);
+  const mounted = useMounted();
+  const hydrated = useCartProductsStore((state) => state.hydrated);
+  const quantity = useCartProductsStore(
+    (state) =>
+      state.products.find((item) => item.id === product.id)?.quantity ?? 0,
+  );
+
+  if (mounted && hydrated && quantity > 0) {
+    return (
+      <QuantityStepper
+        productId={product.id}
+        productName={product.name}
+        quantity={quantity}
+        className={className?.includes("mt-2") ? "mt-2" : undefined}
+      />
+    );
+  }
 
   return (
-    <div className="grid grid-cols-1 gap-2">
-      <Link
-        href={`/products/${product.id}`}
-        aria-label={`View ${product.name}`}
-        className={cn(
-          "flex w-full items-center justify-center gap-2 rounded-lg bg-[#0B3D91] px-3 py-2 font-inter text-sm font-medium text-white transition-colors duration-100 ease-in hover:bg-[#082F73]",
-          className,
-        )}
-      >
-        <Eye className="h-4 w-4" aria-hidden="true" />
-        View
-      </Link>
-      <EnquiryButton
-        productName={product.name}
-        showQuantity
-        showIcon
-        className="flex items-center justify-center gap-2 rounded-lg border border-[#0B3D91] bg-white px-3 py-2 text-sm text-[#0B3D91] hover:bg-[#0B3D91] hover:text-white"
-      />
-    </div>
+    <ButtonPrimitive
+      type="button"
+      width="full"
+      fontSize="sm"
+      aria-label={`Add ${product.name} to cart`}
+      className={cn(
+        "flex items-center justify-center gap-2 rounded-lg px-3 py-2",
+        className,
+      )}
+      onClick={() => {
+        addProduct({
+          id: product.id,
+          image: product.image,
+          name: product.name,
+          price: product.price,
+          color: "Standard",
+        });
+      }}
+    >
+      <ShoppingCart className="h-4 w-4" aria-hidden="true" />
+      {children || "Add to cart"}
+    </ButtonPrimitive>
   );
 };
 
@@ -234,7 +272,7 @@ const Image: React.FC<ImageProps> = ({ className, ...props }) => {
         alt={image.alt}
         fill
         sizes="(max-width: 768px) 50vw, (max-width: 1280px) 25vw, 231px"
-        className={cn("z-0 object-cover", className)}
+        className={cn("z-0 bg-white object-contain", className)}
         {...props}
       />
     </span>
@@ -327,6 +365,7 @@ export {
   Thumbnail,
   ThumbnailBadge,
   Badge,
+  SaveRibbon,
   WishlistButton,
   WishlistAction,
   AddToCart,

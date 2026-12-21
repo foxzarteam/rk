@@ -106,7 +106,7 @@ const Navbar: React.FC<NavbarProps> = () => {
             </Link>
             <Link
               href="/wishlist"
-              aria-label={`Wishlist, ${wishlistCount} items`}
+              aria-label={`Wishlist, ${wishlistCount} ${wishlistCount === 1 ? "item" : "items"}`}
               className="hidden items-center gap-1 md:flex"
             >
               <WishlistIcon className="w-6" />
@@ -114,7 +114,7 @@ const Navbar: React.FC<NavbarProps> = () => {
             </Link>
             <Link
               href="/cart"
-              aria-label={`Cart, ${cartCount} items`}
+              aria-label={`Cart, ${cartCount} ${cartCount === 1 ? "item" : "items"}`}
               className="flex items-center gap-1"
             >
               <CartIcon className="w-6" />

@@ -6,30 +6,27 @@ import Heading from "@/ui/head";
 import Text from "@/ui/text";
 import Button from "@/ui/button";
 import { categories } from "@/lib/categories";
-import { COMPANY_NAME, COMPANY_PHONE } from "@/lib/company";
+import { COMPANY_PHONE } from "@/lib/company";
 
 export default function Page() {
   return (
     <>
       <section className="relative w-full overflow-hidden border-b-4 border-[#0B3D91]">
-        <div className="relative min-h-[220px] w-full sm:h-[320px]">
+        <div className="relative h-[154px] w-full bg-white sm:h-[224px]">
           <Image
-            src="/images/auth.jpg"
-            alt="Hardware and paints stock at the store"
+            src="/images/promo.webp"
+            alt=""
             fill
             priority
             sizes="100vw"
-            className="object-cover"
+            aria-hidden="true"
+            className="scale-110 object-cover blur-md"
           />
           <div className="absolute inset-0 bg-black/50" />
-          <div className="relative z-10 flex h-full min-h-[220px] flex-col items-center justify-center gap-3 px-4 py-12 text-center sm:min-h-[320px]">
+          <div className="relative z-10 flex h-full flex-col items-center justify-center px-4 text-center">
             <Heading as="h1" intent="shop-page" className="text-white">
               About Us
             </Heading>
-            <Text className="max-w-[640px] text-white lg:text-lg">
-              {COMPANY_NAME} supplies cement, steel, paints, electricals, and
-              tiles for homes, shops, and construction sites.
-            </Text>
           </div>
         </div>
       </section>
@@ -46,10 +43,6 @@ export default function Page() {
               plaster, painting, wiring, and flooring. Visit the store or call
               for stock, pack sizes, and site delivery support.
             </Text>
-            <Text>
-              From a single cement bag to bulk steel and paint orders, the team
-              keeps everyday construction supplies ready for local projects.
-            </Text>
             <div className="flex flex-wrap gap-3 pt-2">
               <Link href="/shop">
                 <Button fontSize="sm" className="px-8 py-2.5">
@@ -64,13 +57,13 @@ export default function Page() {
             </div>
           </div>
 
-          <div className="relative aspect-[16/9] overflow-hidden rounded-lg">
+          <div className="relative aspect-[3/2] overflow-hidden rounded-lg bg-white">
             <Image
-              src="/images/promo.jpg"
-              alt="Radhekrishna Hardware and Paints storefront"
+              src="/images/promo.webp"
+              alt="All types of hardware products"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover"
+              className="object-contain"
             />
           </div>
         </div>
@@ -79,20 +72,20 @@ export default function Page() {
           <Heading as="h2" intent="base-section" className="text-center">
             What we stock
           </Heading>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {categories.map((category) => (
               <Link
                 key={category.slug}
                 href={`/shop?category=${category.slug}`}
                 className="overflow-hidden rounded-lg border border-[#E8ECEF] border-t-4 border-t-[#0B3D91] bg-white"
               >
-                <div className="relative h-36">
+                <div className="relative aspect-square">
                   <Image
                     src={category.image}
                     alt={category.name}
                     fill
-                    sizes="(max-width: 640px) 100vw, 20vw"
-                    className="object-cover"
+                    sizes="(max-width: 1024px) 50vw, 25vw"
+                    className="scale-[0.8] object-contain"
                   />
                 </div>
                 <div className="space-y-1 p-4">

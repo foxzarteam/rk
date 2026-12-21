@@ -75,7 +75,7 @@ const ProductThumbnailSlider: React.FC<ProductThumbnailSLiderProps> = ({
             height={308}
             src={`/images/${product}`}
             alt="Product thumbnail"
-            className="h-full w-full object-cover"
+            className="h-full w-full object-contain"
           />
         </div>
       ))}

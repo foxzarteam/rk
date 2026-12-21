@@ -59,9 +59,6 @@ const Footer = () => {
                 <Link href="/about">About</Link>
               </li>
               <li className="text-center font-inter text-sm font-normal text-[#FEFEFE]">
-                <Link href="/blog">Blog</Link>
-              </li>
-              <li className="text-center font-inter text-sm font-normal text-[#FEFEFE]">
                 <Link href="/contact-us">Contact Us</Link>
               </li>
             </ul>
@@ -94,7 +91,7 @@ const Footer = () => {
                 color="white/800"
                 className="text-center lg:order-1 lg:text-left"
               >
-                Copyright © 2023 {COMPANY_NAME}. All rights reserved
+                Copyright © 2026 {COMPANY_NAME}. All rights reserved
               </Text>
             </div>
           </div>

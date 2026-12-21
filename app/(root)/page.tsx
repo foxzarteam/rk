@@ -10,6 +10,8 @@ import Button from "@/ui/button";
 import Heading from "@/ui/head";
 import Text from "@/ui/text";
 import CategorySlider from "@/ui/slider/categorySlider";
+import HeroSlider from "@/ui/slider/heroSlider";
+import ProductSearch from "@/ui/productSearch";
 import OfferCountdown from "@/ui/offerCountdown";
 import * as ProductCard from "@/ui/card/productCard";
 import {
@@ -21,48 +23,30 @@ import {
 
 // data
 import products from "@/data/product.json";
-import { COMPANY_ADDRESS, COMPANY_NAME, COMPANY_PHONE } from "@/lib/company";
+import { COMPANY_PHONE } from "@/lib/company";
 
 export default function Home() {
   return (
     <>
       {/* Hero section */}
-      <SectionLayout
-        bg="bg-[#FFDE21]"
-        className="flex flex-col items-center justify-between lg:grid lg:grid-cols-2 lg:pt-8"
-      >
-        {/* Text content */}
-        <div className="flex w-full flex-col items-center gap-4 p-4 sm:max-w-[600px] sm:p-8 md:max-w-[600px] md:py-16 lg:order-2 lg:max-w-none lg:items-start lg:p-0">
-          <div className="w-full min-w-0 space-y-2 text-center lg:text-left">
-            <Heading as="h1" intent="hero-section">
-              Build with{" "}
-              <span className="underline decoration-[#0B3D91] decoration-4 underline-offset-4">
-                quality
-              </span>{" "}
-              hardware and paints.
-            </Heading>
-            <Text className="md:text-lg lg:text-xl">
-              Cement, steel, paints, electricals, and tiles for every construction job.
-            </Text>
-          </div>
-          <Link href="/shop">
-            <Button fontSize="sm" className="px-14 py-3 md:text-lg">
-              Shopping Now
-            </Button>
-          </Link>
-        </div>
+      <div className="bg-white px-4 py-3 md:hidden">
+        <ProductSearch />
+      </div>
+      <HeroSlider />
+      <h1 className="sr-only">Radhekrishna Hardware and Paints</h1>
 
-        {/* Image content */}
-        <div className="flex w-full items-end justify-center lg:order-1">
-          <Image
-            src="/images/hero.jpg"
-            width={1114}
-            height={1412}
-            alt="Hardware store tools and supplies"
-            priority
-            sizes="(max-width: 640px) 280px, (max-width: 1024px) 340px, 420px"
-            className="h-auto w-full max-w-[280px] object-contain sm:max-w-[340px] lg:max-w-[420px]"
-          />
+      {/* Shop collection section */}
+      <SectionLayout bg="bg-[#F3F5F7]">
+        <div className="space-y-4 px-4 py-10 sm:space-y-8 sm:px-8 md:space-y-12">
+          <Heading
+            as="h2"
+            intent="base-section"
+            className="text-center md:text-left"
+          >
+            Shop by Category
+          </Heading>
+
+          <CategorySlider />
         </div>
       </SectionLayout>
 
@@ -77,12 +61,12 @@ export default function Home() {
             Best Seller
           </Heading>
 
-          <div className="grid grid-cols-2 gap-x-2 gap-y-4 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-4 lg:gap-y-8">
-            {products.slice(0, 8).map((product) => (
+          <div className="grid grid-cols-2 gap-x-2 gap-y-4 md:grid-cols-3 lg:grid-cols-5 lg:gap-x-4 lg:gap-y-8">
+            {products.slice(0, 10).map((product) => (
               <ProductCard.Root key={product.id} data={product}>
                 <ProductCard.Thumbnail>
                   <ProductCard.ThumbnailBadge>
-                    <ProductCard.Badge>new</ProductCard.Badge>
+                    <ProductCard.SaveRibbon />
                     <ProductCard.WishlistButton />
                   </ProductCard.ThumbnailBadge>
 
@@ -112,7 +96,7 @@ export default function Home() {
           <div className="flex justify-center">
             <Link
               href="/shop"
-              className="inline-flex items-center justify-center rounded-lg bg-[#0B3D91] px-10 py-2.5 font-inter text-base font-medium text-white transition-colors duration-100 hover:bg-[#082F73]"
+              className="inline-flex items-center justify-center rounded-lg bg-[#FFDE21] px-10 py-2.5 font-inter text-base font-medium text-[#141718] transition-colors duration-100 hover:bg-[#F2CE12]"
             >
               View All
             </Link>
@@ -120,137 +104,70 @@ export default function Home() {
         </div>
       </SectionLayout>
 
-      {/* Welcome section */}
-      <div className="relative grid overflow-hidden lg:grid-cols-2">
-        <div className="flex w-full items-center bg-[#FFDE21] lg:absolute lg:inset-y-0 lg:left-0 lg:w-1/2 lg:overflow-hidden">
-          <div className="w-full max-w-[720px] space-y-6 p-4 sm:p-8 lg:space-y-3 lg:p-5 xl:space-y-4 xl:p-8">
-            <div className="space-y-4 lg:space-y-2">
-              <Text
-                weight={700}
-                transform="uppercase"
-                color="blue"
-                className="lg:text-sm"
-              >
-                Welcome to Radhekrishna
-              </Text>
-              <Heading
-                as="h2"
-                intent="base-section"
-                className="lg:text-[26px] lg:leading-tight xl:text-[34px]"
-              >
-                Your trusted hardware &amp; construction partner
-              </Heading>
-              <Text size="sm">
-                Discover quality hardware, premium paints and reliable construction materials at the right prices. Everything you need to build, repair and transform your spaces — all under one roof.
-              </Text>
-            </div>
-            <div className="pt-4 sm:pt-5">
-              <Link href="/shop" className="inline-block">
-                <Button fontSize="sm" className="py-1.5 md:text-base lg:py-1 lg:text-sm xl:text-base">
-                  Shop now
-                </Button>
-              </Link>
-            </div>
-          </div>
-        </div>
-
-        <div
-          className="relative w-full lg:col-start-2"
-          style={{ aspectRatio: "1600 / 852" }}
-        >
-          <Image
-            src="/images/truck.png"
-            alt="Radhekrishna delivery truck loaded with cement, paints, tiles, pipes, and cables"
-            fill
-            sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover"
-          />
-        </div>
-      </div>
-
-      {/* Shop collection section */}
-      <SectionLayout>
-        <div className="space-y-4 px-4 py-10 sm:space-y-8 sm:px-8 md:space-y-12">
-          <Heading
-            as="h2"
-            intent="base-section"
-            className="text-center md:text-left"
-          >
-            Shop by Category
-          </Heading>
-
-          <CategorySlider />
-        </div>
-      </SectionLayout>
-
       {/* Features section */}
       <SectionLayout>
         <div className="grid grid-cols-2 gap-x-2 gap-y-6 p-4 sm:p-8 md:grid-cols-4 lg:gap-6 lg:py-10">
-          <div className="space-y-4 border-t-4 border-[#0B3D91] bg-[#F3F5F7] px-4 py-8 lg:px-8 lg:py-12">
-            <DeliveryIcon className="h-12 w-12" />
-            <div className="space-y-1 md:space-y-2">
+          <div className="feature-card space-y-4 border-t-4 border-[#FFDE21] bg-[#0B3D91] px-4 py-8 text-white lg:px-8 lg:py-12">
+            <DeliveryIcon stroke="currentColor" className="feature-card-icon relative z-[1] h-12 w-12" />
+            <div className="relative z-[1] space-y-1 md:space-y-2">
               <Text
                 size="sm"
                 weight={600}
                 family="poppins"
-                color="black/800"
-                className="lg:text-xl"
+                className="text-inherit lg:text-xl"
               >
                 Free Shipping
               </Text>
-              <Text size="sm" color="gray">
+              <Text size="sm" className="text-inherit">
                 Order above ₹2,000
               </Text>
             </div>
           </div>
-          <div className="space-y-4 border-t-4 border-[#0B3D91] bg-[#F3F5F7] px-4 py-8 lg:px-8 lg:py-12">
-            <MoneyIcon className="h-12 w-12" />
-            <div className="space-y-1 md:space-y-2">
+          <div className="feature-card space-y-4 border-t-4 border-[#FFDE21] bg-[#0B3D91] px-4 py-8 text-white lg:px-8 lg:py-12">
+            <MoneyIcon stroke="currentColor" className="feature-card-icon relative z-[1] h-12 w-12" />
+            <div className="relative z-[1] space-y-1 md:space-y-2">
               <Text
                 size="sm"
                 weight={600}
                 family="poppins"
-                color="black/800"
-                className="lg:text-xl"
+                className="text-inherit lg:text-xl"
               >
-                Money-back
+                Quality Product
               </Text>
-              <Text size="sm" color="gray">
-                30 days guarantee
+              <Text size="sm" className="text-inherit">
+                Reliable quality for every project
               </Text>
             </div>
           </div>
-          <div className="space-y-4 border-t-4 border-[#0B3D91] bg-[#F3F5F7] px-4 py-8 lg:px-8 lg:py-12">
-            <LockIcon className="h-12 w-12" />
-            <div className="space-y-1 md:space-y-2">
+          <div className="feature-card space-y-4 border-t-4 border-[#FFDE21] bg-[#0B3D91] px-4 py-8 text-white lg:px-8 lg:py-12">
+            <LockIcon stroke="currentColor" className="feature-card-icon relative z-[1] h-12 w-12" />
+            <div className="relative z-[1] space-y-1 md:space-y-2">
               <Text
                 size="sm"
                 weight={600}
                 family="poppins"
-                color="black/800"
-                className="lg:text-xl"
+                className="text-inherit lg:text-xl"
               >
-                Secure Payments
+                Trusted
               </Text>
-              <Text size="sm" color="gray">
-                Safe in-store and online payments
+              <Text size="sm" className="whitespace-nowrap text-[10px] text-inherit min-[390px]:text-sm md:text-xs lg:text-sm">
+                Trusted by customers
               </Text>
             </div>
           </div>
-          <div className="space-y-4 border-t-4 border-[#0B3D91] bg-[#F3F5F7] px-4 py-8 lg:px-8 lg:py-12">
-            <CallIcon className="h-12 w-12" />
-            <div className="space-y-1 md:space-y-2">
+          <div className="feature-card space-y-4 border-t-4 border-[#FFDE21] bg-[#0B3D91] px-4 py-8 text-white lg:px-8 lg:py-12">
+            <CallIcon stroke="currentColor" className="feature-card-icon relative z-[1] h-12 w-12" />
+            <div className="relative z-[1] space-y-1 md:space-y-2">
               <Text
                 size="sm"
                 weight={600}
                 family="poppins"
-                color="black/800"
-                className="lg:text-xl"
+                className="text-inherit lg:text-xl"
               >
                 24/7 Support
               </Text>
-              <Text size="sm" color="gray">
-                <Link href={`tel:${COMPANY_PHONE}`} className="hover:underline">
+              <Text size="sm" className="text-inherit">
+                <Link href={`tel:${COMPANY_PHONE}`} className="text-inherit hover:underline">
                   Call {COMPANY_PHONE}
                 </Link>
               </Text>
@@ -261,13 +178,13 @@ export default function Home() {
 
       {/* Promotion section */}
       <div className="relative grid overflow-hidden lg:grid-cols-2">
-        <div className="relative aspect-[16/9] w-full">
+        <div className="relative aspect-[3/2] w-full bg-white">
           <Image
-            src="/images/promo.jpg"
-            alt="Radhekrishna Hardware and Paints storefront"
+            src="/images/promo.webp"
+            alt="All types of hardware products"
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover"
+            className="scale-90 object-contain"
           />
         </div>
 
@@ -280,7 +197,7 @@ export default function Home() {
                 color="blue"
                 className="lg:text-sm"
               >
-                promotion
+                radhekrisna
               </Text>
               <Heading
                 as="h2"
@@ -308,26 +225,6 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Newsfeed section */}
-      <SectionLayout bg="bg-[#0B3D91]">
-        <div className="space-y-10 px-4 py-10 sm:px-8">
-          <div className="space-y-4 text-center">
-            <Text weight={700} transform="uppercase" color="white/800">
-              newsfeed
-            </Text>
-            <Heading as="h2" intent="base-section" className="text-white">
-              From the store
-            </Heading>
-            <Text size="sm" color="white">
-              Construction materials, paints, and hardware for local projects
-            </Text>
-            <Text size="xl" weight={500} family="poppins" color="white/800">
-              {COMPANY_NAME}
-            </Text>
-            <Text size="sm" color="white">{COMPANY_ADDRESS}</Text>
-          </div>
-        </div>
-      </SectionLayout>
     </>
   );
 }

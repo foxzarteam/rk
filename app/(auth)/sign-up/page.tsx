@@ -26,11 +26,11 @@ export default function Page() {
           </div>
 
           <Image
-            src="/images/auth.jpg"
-            width={2000}
-            height={2000}
-            alt="auth"
-            className="h-auto w-full max-w-[240px] sm:max-w-[320px] lg:h-[430px] lg:w-auto lg:max-w-none"
+            src="/images/promo.webp"
+            width={1536}
+            height={1024}
+            alt="All types of hardware products"
+            className="h-auto w-full max-w-[240px] object-contain sm:max-w-[320px] lg:max-h-[430px] lg:w-full lg:max-w-[645px]"
           />
         </div>
 

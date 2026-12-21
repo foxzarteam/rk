@@ -8,7 +8,9 @@ import { useMounted } from "@/hooks/useMounted";
 const CartTable = () => {
   const mounted = useMounted();
   const storedProducts = useCartProductsStore((state) => state.products);
-  const cartProducts = mounted ? storedProducts : [];
+  const hydrated = useCartProductsStore((state) => state.hydrated);
+  const ready = mounted && hydrated;
+  const cartProducts = ready ? storedProducts : [];
 
   return (
     <table className="h-fit w-full">
@@ -30,7 +32,7 @@ const CartTable = () => {
       </thead>
 
       <tbody>
-        {mounted && cartProducts.length === 0 && (
+        {ready && cartProducts.length === 0 && (
           <tr>
             <td colSpan={5} className="py-10 text-center font-inter text-base text-[#6C7275]">
               Your cart is empty.

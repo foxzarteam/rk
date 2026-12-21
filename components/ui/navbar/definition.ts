@@ -1,7 +1,10 @@
+import type { LucideIcon } from "lucide-react";
+
 export interface SubLinkProps {
   id: string;
   path: string;
   name: string;
+  icon?: LucideIcon;
   subLinks?: SubLinkProps[];
 }
 

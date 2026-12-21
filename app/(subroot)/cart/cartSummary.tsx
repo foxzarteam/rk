@@ -2,13 +2,16 @@
 
 // package
 import { useState } from "react";
+import { Phone } from "lucide-react";
+
+import { COMPANY_PHONE } from "@/lib/company";
 
 // ui
 import EnquiryButton from "@/app/(subroot)/cart/enquiryButton";
 
 // lib
 import { cn, formatCurrency } from "@/lib/utils";
-import { useCartProductsStore } from "@/stores/zustand";
+import { cartTotal, useCartProductsStore } from "@/stores/zustand";
 import { useMounted } from "@/hooks/useMounted";
 
 const cartSelectMenus: CartSelectItemProps["data"][] = [
@@ -31,8 +34,9 @@ const cartSelectMenus: CartSelectItemProps["data"][] = [
 
 const CartSummary = () => {
   const mounted = useMounted();
-  const storedTotal = useCartProductsStore((state) => state.total);
-  const total = mounted ? storedTotal : 0;
+  const storedTotal = useCartProductsStore((state) => cartTotal(state.products));
+  const hydrated = useCartProductsStore((state) => state.hydrated);
+  const total = mounted && hydrated ? storedTotal : 0;
   const [cartSelect, setCartSelect] = useState<string>(cartSelectMenus[0].name);
 
   const handleCartSelect = (value: string) => {
@@ -77,7 +81,16 @@ const CartSummary = () => {
           </div>
         </div>
 
-        <EnquiryButton />
+        <div className="space-y-3">
+          <EnquiryButton />
+          <a
+            href={`tel:${COMPANY_PHONE}`}
+            className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#FFDE21] px-6 py-2.5 text-center font-inter text-lg font-medium text-[#141718] transition-colors duration-100 hover:bg-[#F2CE12]"
+          >
+            <Phone className="h-5 w-5" aria-hidden="true" />
+            Call Now
+          </a>
+        </div>
       </div>
       {/*       </div> */}
     </div>

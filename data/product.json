@@ -1,122 +1,146 @@
 [
   {
     "id": 1,
-    "category": "cement",
+    "category": "cement-construction",
     "image": {
-      "src": "/images/cement-1.jpg",
-      "alt": "OPC Cement 50kg Bag"
+      "src": "/images/product/p1.webp",
+      "alt": "Ultratech PPC Cement, 50 Kg Bag"
     },
     "rating": 5,
-    "name": "OPC Cement 50kg Bag",
-    "price": 380,
-    "description": "High-strength OPC cement for foundations, slabs, and general construction work."
-  },
-  {
-    "id": 2,
-    "category": "cement",
-    "image": {
-      "src": "/images/cement-2.jpg",
-      "alt": "PPC Portland Cement 50kg"
-    },
-    "rating": 5,
-    "name": "PPC Portland Cement 50kg",
-    "price": 365,
-    "description": "Portland pozzolana cement for plaster, brickwork, and durable finishing."
-  },
-  {
-    "id": 3,
-    "category": "steel",
-    "image": {
-      "src": "/images/steel-1.jpg",
-      "alt": "TMT Steel Bar 12mm"
-    },
-    "rating": 5,
-    "name": "TMT Steel Bar 12mm",
-    "price": 68,
-    "description": "Fe 500 TMT bars for columns, beams, and reinforced concrete structures."
-  },
-  {
-    "id": 4,
-    "category": "steel",
-    "image": {
-      "src": "/images/steel-2.jpg",
-      "alt": "GI Binding Wire 20kg"
-    },
-    "rating": 4,
-    "name": "GI Binding Wire 20kg",
-    "price": 1450,
-    "description": "Galvanised binding wire for tying TMT bars and site reinforcement work."
-  },
-  {
-    "id": 5,
-    "category": "paints",
-    "image": {
-      "src": "/images/paints-1.jpg",
-      "alt": "Interior Emulsion Paint 20L"
-    },
-    "rating": 5,
-    "name": "Interior Emulsion Paint 20L",
-    "price": 4200,
-    "description": "Smooth interior emulsion for walls and ceilings with a clean, lasting finish."
-  },
-  {
-    "id": 6,
-    "category": "paints",
-    "image": {
-      "src": "/images/paints-2.jpg",
-      "alt": "Exterior Weatherproof Paint 10L"
-    },
-    "rating": 5,
-    "name": "Exterior Weatherproof Paint 10L",
-    "price": 2850,
-    "description": "Weatherproof exterior paint that protects walls from sun, rain, and dust."
-  },
-  {
-    "id": 7,
-    "category": "electrical",
-    "image": {
-      "src": "/images/electrical-1.jpg",
-      "alt": "LED Bulb 9W Pack of 4"
-    },
-    "rating": 5,
-    "name": "LED Bulb 9W Pack of 4",
-    "price": 399,
-    "description": "Energy-saving 9W LED bulbs for homes, shops, and site lighting."
-  },
-  {
-    "id": 8,
-    "category": "electrical",
-    "image": {
-      "src": "/images/electrical-2.jpg",
-      "alt": "Modular Switch Board 8 Module"
-    },
-    "rating": 4,
-    "name": "Modular Switch Board 8 Module",
-    "price": 850,
-    "description": "Ready modular switch board for lighting, fans, and household electrical points."
+    "name": "Ultratech PPC Cement, 50 Kg Bag",
+    "price": 410,
+    "description": "UltraTech Portland Pozzolana Cement in a 50 kg bag for plaster, brickwork, and general construction."
   },
   {
     "id": 9,
-    "category": "tiles",
+    "category": "plywood-boards",
     "image": {
-      "src": "/images/tiles-1.jpg",
-      "alt": "Ceramic Floor Tiles 2x2 ft"
+      "src": "/images/product/p17.webp",
+      "alt": "Greenply Ecotec 710 BWP Plywood"
     },
     "rating": 5,
-    "name": "Ceramic Floor Tiles 2x2 ft",
-    "price": 980,
-    "description": "Durable ceramic floor tiles for living rooms, shops, and corridors."
+    "name": "Greenply Ecotec 710 BWP Plywood",
+    "price": 1790,
+    "description": "Greenply Ecotec 710 BWP grade plywood for furniture, interiors, and other woodwork, with a 10 year warranty."
+  },
+  {
+    "id": 2,
+    "category": "tile-stone-solutions",
+    "image": {
+      "src": "/images/product/p10.webp",
+      "alt": "Roff T34 Starlike Epoxy Tile Grout"
+    },
+    "rating": 5,
+    "name": "Roff T34 Starlike Epoxy Tile Grout",
+    "price": 800,
+    "description": "Roff T34 Starlike epoxy tile grout for durable, easy-to-clean joints between floor and wall tiles."
+  },
+  {
+    "id": 3,
+    "category": "paints-wall-finishes",
+    "image": {
+      "src": "/images/product/p7.webp",
+      "alt": "Asian Paints Apex Ultima Protek"
+    },
+    "rating": 5,
+    "name": "Asian Paints Apex Ultima Protek",
+    "price": 650,
+    "description": "Asian Paints Apex Ultima Protek exterior paint with lamination guard for protection against weather."
   },
   {
     "id": 10,
-    "category": "tiles",
+    "category": "waterproofing-solutions",
     "image": {
-      "src": "/images/tiles-2.jpg",
-      "alt": "Wall Tiles 1x1.5 ft"
+      "src": "/images/product/p18.webp",
+      "alt": "Dr. Fixit 112 Pidifin 2K Waterproof Coating"
     },
     "rating": 5,
-    "name": "Wall Tiles 1x1.5 ft",
-    "price": 760,
-    "description": "Easy-clean wall tiles for kitchens, bathrooms, and utility areas."
+    "name": "Dr. Fixit 112 Pidifin 2K Waterproof Coating",
+    "price": 460,
+    "description": "Dr. Fixit 112 Pidifin 2K acrylic cementitious waterproof coating for protection against water ingress."
+  },
+  {
+    "id": 7,
+    "category": "plumbing-water-tanks",
+    "image": {
+      "src": "/images/product/p14.webp",
+      "alt": "Ashirvad 3 Layer Overhead Tank, White"
+    },
+    "rating": 5,
+    "name": "Ashirvad 3 Layer Overhead Tank, White",
+    "price": 8200,
+    "description": "Ashirvad 3 layer overhead water tank in white, made with food grade material for storing water at homes and buildings."
+  },
+  {
+    "id": 4,
+    "category": "electrical-supplies",
+    "image": {
+      "src": "/images/product/p3.webp",
+      "alt": "Finolex Silver FR Wire"
+    },
+    "rating": 5,
+    "name": "Finolex Silver FR Wire",
+    "price": 1750,
+    "description": "Finolex flame retardant PVC insulated wire for household and building electrical wiring."
+  },
+  {
+    "id": 8,
+    "category": "led-lighting",
+    "image": {
+      "src": "/images/product/p12.webp",
+      "alt": "Wipro Alpha Trimless Black COB LED Spotlight"
+    },
+    "rating": 5,
+    "name": "Wipro Alpha Trimless Black COB LED Spotlight",
+    "price": 700,
+    "description": "Wipro Alpha trimless black COB LED spotlight, 7W, for focused indoor lighting with low glare."
+  },
+  {
+    "id": 5,
+    "category": "fevicol-adhesives",
+    "image": {
+      "src": "/images/product/p5.webp",
+      "alt": "MYK Laticrete 303 Grey Tile Adhesive, 20Kg Bag"
+    },
+    "rating": 5,
+    "name": "MYK Laticrete 303 Grey Tile Adhesive, 20Kg Bag",
+    "price": 380,
+    "description": "MYK Laticrete 303 grey tile adhesive in a 20 kg bag for fixing floor and wall tiles."
+  },
+  {
+    "id": 11,
+    "category": "power-hand-tools",
+    "image": {
+      "src": "/images/product/p20.webp",
+      "alt": "Dongcheng Rotary Hammer, 26mm, SDS Plus - DZC05-26B"
+    },
+    "rating": 5,
+    "name": "Dongcheng Rotary Hammer, 26mm, SDS Plus - DZC05-26B",
+    "price": 4500,
+    "description": "Dongcheng DZC05-26B 26mm SDS Plus rotary hammer with drill, hammer drill, and chisel modes."
+  },
+  {
+    "id": 12,
+    "category": "general-hardware",
+    "image": {
+      "src": "/images/product/p22.webp",
+      "alt": "Blue HDPE Drum for Multipurpose Storage 90-100 LTR"
+    },
+    "rating": 5,
+    "name": "Blue HDPE Drum for Multipurpose Storage 90-100 LTR",
+    "price": 2149,
+    "description": "Blue HDPE drum with a 90-100 litre capacity for multipurpose storage."
+  },
+  {
+    "id": 6,
+    "category": "kitchen-accessories",
+    "image": {
+      "src": "/images/product/p8.webp",
+      "alt": "Jaquar Florentine Prime Kitchen Sink Cock, Chrome"
+    },
+    "rating": 5,
+    "name": "Jaquar Florentine Prime Kitchen Sink Cock, Chrome",
+    "price": 2000,
+    "description": "Jaquar Florentine Prime kitchen sink cock in chrome finish with a swivel spout for kitchen sinks."
   }
 ]

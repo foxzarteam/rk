@@ -96,7 +96,7 @@ export default function CatalogSlider() {
             <ProductCard.Root data={product}>
               <ProductCard.Thumbnail>
                 <ProductCard.ThumbnailBadge>
-                  <ProductCard.Badge>new</ProductCard.Badge>
+                  <ProductCard.SaveRibbon />
                   <ProductCard.WishlistButton />
                 </ProductCard.ThumbnailBadge>
 

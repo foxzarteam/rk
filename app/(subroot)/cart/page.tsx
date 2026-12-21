@@ -8,7 +8,6 @@ import SectionLayout from "@/layouts/sectionLayout";
 
 // ui
 import Heading from "@/ui/head";
-import Text from "@/ui/text";
 import CartSummary from "@/app/(subroot)/cart/cartSummary";
 import CartCoupon from "@/app/(subroot)/cart/cartCoupon";
 import CartTable from "@/app/(subroot)/cart/cartTable";
@@ -17,14 +16,15 @@ export default function Page() {
   return (
     <>
       <section className="relative w-full overflow-hidden border-b-4 border-[#0B3D91]">
-        <div className="relative min-h-[220px] w-full sm:h-[320px]">
+        <div className="relative h-[154px] w-full bg-white sm:h-[224px]">
           <Image
-            src="/images/auth.jpg"
-            alt="Hardware and paints stock at the store"
+            src="/images/promo.webp"
+            alt=""
             fill
             priority
             sizes="100vw"
-            className="object-cover"
+            aria-hidden="true"
+            className="scale-110 object-cover blur-md"
           />
           <div className="absolute inset-0 bg-black/50" />
 
@@ -36,14 +36,10 @@ export default function Page() {
             <p className="font-inter text-sm font-medium text-white">back</p>
           </Link>
 
-          <div className="relative z-10 flex h-full min-h-[220px] flex-col items-center justify-center gap-3 px-4 py-12 text-center sm:min-h-[320px]">
+          <div className="relative z-10 flex h-full flex-col items-center justify-center px-4 text-center">
             <Heading as="h1" intent="shop-page" className="text-white">
               Cart
             </Heading>
-            <Text className="max-w-[640px] text-white lg:text-lg">
-              Review the products in your cart and send an enquiry for price,
-              stock, and delivery.
-            </Text>
           </div>
         </div>
       </section>

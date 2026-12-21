@@ -25,10 +25,7 @@ const ProductRecommendation = () => {
           >
             <ProductCard.Thumbnail>
               <ProductCard.ThumbnailBadge>
-                <div className="space-y-2">
-                  <ProductCard.Badge intent="default">new</ProductCard.Badge>
-                  <ProductCard.Badge intent="discount">-50%</ProductCard.Badge>
-                </div>
+                <ProductCard.SaveRibbon />
                 <ProductCard.WishlistButton />
               </ProductCard.ThumbnailBadge>
 
