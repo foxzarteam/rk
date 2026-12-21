@@ -31,7 +31,7 @@ export default function Logo({
         src="/images/logo.webp"
         alt={COMPANY_NAME}
         width={960}
-        height={240}
+        height={320}
         sizes="(max-width: 640px) 150px, 190px"
         priority={priority}
         className={cn("max-w-full object-contain", sizes[variant])}

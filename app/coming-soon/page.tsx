@@ -49,7 +49,7 @@ export default function ComingSoonPage() {
           src="/images/logo.webp"
           alt={COMPANY_NAME}
           width={960}
-          height={240}
+          height={320}
           priority
           className="mx-auto h-16 w-auto object-contain"
         />
